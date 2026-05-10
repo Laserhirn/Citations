@@ -1,0 +1,1682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cubert Hyperspectral — Citations</title>
+<style>
+/* ── FONTS ── */
+@font-face {
+  font-family: 'GC Nordix';
+  src: url('fonts/gcnordix-bold.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'GC Nordix';
+  src: url('fonts/gcnordix-extrabold.woff') format('woff');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Roboto+Mono:wght@400;500;600&display=swap');
+
+/* ── BRAND TOKENS (subset needed for Citations) ── */
+:root {
+  --c-ink-dark:         #191932;
+  --c-ink-dark-soft:    #22233f;
+  --c-paper:            #ffffff;
+  --c-paper-warm:       #f5f0eb;
+  --c-text-light:       #f5f0eb;
+  --c-text-light-soft:  #c9bfb6;
+  --c-tron:             #00f0c8;
+  --c-tron-deep:        #00b89a;
+  --c-lilac:            #b48cff;
+  --c-lime:             #a5e85e;
+  --c-red-bright:       #ff6b5a;
+  --c-border-dark:      #2a2a40;
+
+  --font-display: 'GC Nordix', 'Roboto', sans-serif;
+  --font-body:    'Roboto', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono:    'Roboto Mono', ui-monospace, monospace;
+
+  --radius:       12px;
+  --pill-radius:  8px;
+  --glow-tron-soft: 0 0 9px rgba(0,240,200,0.40);
+
+  /* legacy aliases used by literature CSS */
+  --yellow: #d29922;
+  --orange: #e07e2e;
+}
+
+/* ── PAGE LAYOUT ── */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--c-ink-dark);
+  color: var(--c-text-light);
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.5;
+  padding: 24px 28px 60px;
+  min-height: 100vh;
+}
+.page-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--c-border-dark);
+}
+.page-header .logo {
+  width: 40px; height: 40px;
+  background: var(--c-tron);
+  color: var(--c-ink-dark);
+  border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 16px;
+  letter-spacing: 0.04em;
+}
+.page-header .title {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--c-text-light);
+}
+.page-header .sub {
+  font-size: 11px;
+  color: var(--c-text-light-soft);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-top: 2px;
+}
+.container { max-width: 1200px; margin: 0 auto; }
+
+/* ── Literature tab (PROJ-025) ──────────────────────────────────────────── */
+.lit-hero {
+  background: var(--c-ink-dark-soft);
+  border: 1px solid var(--c-border-dark);
+  border-left: 3px solid var(--c-tron);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.lit-hero-text { flex: 1; min-width: 320px; }
+.lit-hero-title {
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--c-text-light);
+  margin-bottom: 6px;
+}
+.lit-hero-blurb { font-size: 13px; color: var(--c-text-light-soft); line-height: 1.5; max-width: 720px; }
+
+.lit-founder-callout {
+  background: rgba(0,240,200,0.06);
+  border: 1px solid rgba(0,240,200,0.25);
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin-bottom: 18px;
+  font-size: 12px;
+  color: var(--c-text-light-soft);
+  line-height: 1.5;
+  font-style: italic;
+}
+.lit-founder-callout strong { color: var(--c-tron); font-style: normal; font-weight: 600; }
+
+.lit-cluster-banner {
+  width: 100%;
+  max-height: 220px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  border: 1px solid var(--c-border-dark);
+  margin-bottom: 18px;
+  display: block;
+}
+
+.lit-controls {
+  background: var(--c-ink-dark-soft);
+  border: 1px solid var(--c-border-dark);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+  margin-bottom: 18px;
+}
+.lit-pill-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+.lit-pill-row:last-child { margin-bottom: 0; }
+.lit-pill {
+  padding: 6px 14px;
+  border-radius: var(--pill-radius);
+  border: 1px solid var(--c-border-dark);
+  background: transparent;
+  color: var(--c-text-light-soft);
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s, background 0.15s, box-shadow 0.15s;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.lit-pill:hover { color: var(--c-tron); border-color: var(--c-tron-deep); }
+.lit-pill.active {
+  color: var(--c-ink-dark);
+  background: var(--c-tron);
+  border-color: var(--c-tron);
+  box-shadow: var(--glow-tron-soft);
+}
+.lit-pill .lit-pill-count {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  opacity: 0.7;
+  font-weight: 500;
+}
+.lit-pill.active .lit-pill-count { opacity: 0.85; }
+.lit-subpill {
+  padding: 4px 11px;
+  border-radius: 14px;
+  border: 1px solid var(--c-border-dark);
+  background: transparent;
+  color: var(--c-text-light-soft);
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s, background 0.15s;
+}
+.lit-subpill:hover { color: var(--c-tron); border-color: var(--c-tron-deep); }
+.lit-subpill.active {
+  color: var(--c-tron);
+  border-color: var(--c-tron);
+  background: rgba(0,240,200,0.08);
+}
+
+.lit-toolbar {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+  border-top: 1px solid var(--c-border-dark);
+  padding-top: 12px;
+  margin-top: 12px;
+}
+.lit-search {
+  flex: 1;
+  min-width: 240px;
+  background: var(--c-ink-dark);
+  border: 1px solid var(--c-border-dark);
+  color: var(--c-text-light);
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-family: var(--font-body);
+  font-size: 13px;
+}
+.lit-search:focus { outline: 2px solid var(--c-tron); outline-offset: 1px; border-color: var(--c-tron); }
+.lit-select {
+  background: var(--c-ink-dark);
+  border: 1px solid var(--c-border-dark);
+  color: var(--c-text-light);
+  padding: 8px 10px;
+  border-radius: 6px;
+  font-family: var(--font-body);
+  font-size: 12px;
+  cursor: pointer;
+}
+.lit-toolbar-label { font-size: 10px; color: var(--c-text-light-soft); text-transform: uppercase; letter-spacing: 0.08em; font-weight: 600; }
+.lit-reset-btn {
+  background: transparent;
+  border: 1px solid var(--c-border-dark);
+  color: var(--c-text-light-soft);
+  padding: 7px 14px;
+  border-radius: 6px;
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s;
+}
+.lit-reset-btn:hover { color: var(--c-tron); border-color: var(--c-tron); }
+
+.lit-results-meta {
+  font-size: 11px;
+  color: var(--c-text-light-soft);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 12px;
+  font-family: var(--font-mono);
+}
+.lit-results-meta strong { color: var(--c-tron); }
+
+.lit-list { display: flex; flex-direction: column; gap: 12px; }
+.lit-card {
+  background: var(--c-ink-dark-soft);
+  border: 1px solid var(--c-border-dark);
+  border-radius: var(--radius);
+  padding: 16px 20px;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.lit-card:hover { border-color: var(--c-tron-deep); box-shadow: 0 0 0 1px rgba(0,240,200,0.18); }
+.lit-card-title {
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.35;
+  margin-bottom: 6px;
+  letter-spacing: 0.01em;
+}
+.lit-card-title a { color: var(--c-text-light); text-decoration: none; }
+.lit-card-title a:hover { color: var(--c-tron); }
+.lit-card-meta {
+  font-size: 12px;
+  color: var(--c-text-light-soft);
+  margin-bottom: 10px;
+  font-family: var(--font-body);
+}
+.lit-card-meta .lit-meta-sep { margin: 0 6px; opacity: 0.5; }
+.lit-card-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+.lit-cluster-chip {
+  padding: 3px 9px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-family: var(--font-display);
+}
+.lit-cluster-chip.cluster-Agriculture    { background: rgba(165,232,94,0.15);  color: var(--c-lime); }
+.lit-cluster-chip.cluster-Environmental  { background: rgba(0,240,200,0.15);   color: var(--c-tron); }
+.lit-cluster-chip.cluster-Medical        { background: rgba(255,107,90,0.15);  color: var(--c-red-bright); }
+.lit-cluster-chip.cluster-Defense        { background: rgba(180,140,255,0.15); color: var(--c-lilac); }
+.lit-cluster-chip.cluster-Industrial     { background: rgba(210,153,34,0.15);  color: var(--yellow); }
+.lit-cluster-chip.cluster-RD             { background: rgba(70,120,255,0.18);  color: #6f8dff; }
+.lit-subtag-chip {
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 600;
+  background: rgba(255,255,255,0.05);
+  color: var(--c-text-light-soft);
+  border: 1px solid var(--c-border-dark);
+  letter-spacing: 0.04em;
+}
+.lit-product-chip {
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 600;
+  background: rgba(0,240,200,0.08);
+  color: var(--c-tron);
+  border: 1px solid rgba(0,240,200,0.25);
+  font-family: var(--font-mono);
+  letter-spacing: 0.02em;
+}
+.lit-unverified-badge {
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 600;
+  background: rgba(224,126,46,0.12);
+  color: var(--orange);
+  border: 1px solid rgba(224,126,46,0.3);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.lit-card-summary {
+  font-size: 13px;
+  color: var(--c-text-light);
+  line-height: 1.5;
+  margin-bottom: 10px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.lit-card-summary.expanded {
+  -webkit-line-clamp: unset;
+  overflow: visible;
+}
+.lit-card-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.lit-doi {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--c-text-light-soft);
+  text-decoration: none;
+}
+.lit-doi:hover { color: var(--c-tron); }
+.lit-card-toggle {
+  background: transparent;
+  border: none;
+  color: var(--c-tron);
+  font-family: var(--font-display);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  padding: 0;
+}
+.lit-card-toggle:hover { color: var(--c-tron-deep); }
+
+.lit-empty {
+  background: var(--c-ink-dark-soft);
+  border: 1px dashed var(--c-border-dark);
+  border-radius: var(--radius);
+  padding: 60px 20px;
+  text-align: center;
+  color: var(--c-text-light-soft);
+  font-size: 14px;
+}
+.lit-empty-title {
+  font-family: var(--font-display);
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--c-text-light);
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+/* ── Citations: 3-mode segmented toggle ──────────────────── */
+.lit-mode-toggle {
+  display: flex;
+  gap: 0;
+  margin-bottom: 18px;
+  background: var(--c-ink-dark-soft);
+  border: 1px solid var(--c-border-dark);
+  border-radius: var(--radius);
+  padding: 6px;
+  overflow: hidden;
+  flex-wrap: wrap;
+}
+.lit-mode-btn {
+  flex: 1;
+  min-width: 200px;
+  background: transparent;
+  border: none;
+  color: var(--c-text-light-soft);
+  padding: 12px 16px;
+  border-radius: 6px;
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: color 0.15s, background 0.15s, box-shadow 0.15s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  line-height: 1.2;
+}
+.lit-mode-btn:hover { color: var(--c-tron); }
+.lit-mode-btn.active {
+  color: var(--c-ink-dark);
+  background: var(--c-tron);
+  box-shadow: var(--glow-tron-soft);
+}
+.lit-mode-btn .lit-mode-count {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  opacity: 0.75;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.lit-mode-btn.active .lit-mode-count { opacity: 0.85; }
+.lit-mode-btn .lit-mode-sub {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 10px;
+  font-weight: 400;
+  text-transform: none;
+  letter-spacing: 0;
+  opacity: 0.7;
+  margin-top: 2px;
+}
+
+/* Anchor & hardware chips for Methodology Lineage mode */
+.lit-anchor-chip {
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 600;
+  background: rgba(180,140,255,0.12);
+  color: var(--c-lilac);
+  border: 1px solid rgba(180,140,255,0.3);
+  font-family: var(--font-mono);
+  letter-spacing: 0.02em;
+}
+.lit-hw-chip {
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  border: 1px solid var(--c-border-dark);
+}
+.lit-hw-chip.hw-cubert {
+  background: rgba(165,232,94,0.15);
+  color: var(--c-lime);
+  border-color: rgba(165,232,94,0.35);
+}
+.lit-hw-chip.hw-other {
+  background: rgba(255,255,255,0.04);
+  color: var(--c-text-light-soft);
+}
+.lit-hw-chip.hw-unknown {
+  background: transparent;
+  color: var(--c-text-light-soft);
+  opacity: 0.7;
+}
+.lit-card-cites {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--c-text-light-soft);
+  margin-top: 4px;
+  letter-spacing: 0.02em;
+  opacity: 0.85;
+}
+
+/* Kind chip for Posters & Presentations mode */
+.lit-kind-chip {
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 600;
+  background: rgba(70,120,255,0.12);
+  color: #6f8dff;
+  border: 1px solid rgba(70,120,255,0.3);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.lit-conf-line {
+  font-size: 12px;
+  color: var(--c-text-light-soft);
+  margin-bottom: 8px;
+  font-family: var(--font-body);
+  font-style: italic;
+}
+
+.lit-filter-row-label {
+  font-family: var(--font-display);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--c-text-light-soft);
+  align-self: center;
+  margin-right: 4px;
+}
+
+/* Comparison badge — calls out vendor-benchmark papers */
+.lit-vs-chip {
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 700;
+  background: var(--c-tron);
+  color: var(--c-ink-dark);
+  border: 1px solid var(--c-tron);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-family: var(--font-display);
+  box-shadow: var(--glow-tron-soft);
+}
+
+/* Citations hero: total + per-mode breakdown */
+.lit-hero-stats { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; flex-shrink: 0; }
+.lit-total-stat {
+  background: var(--c-tron);
+  color: var(--c-ink-dark);
+  font-family: var(--font-mono);
+  font-weight: 600;
+  padding: 12px 18px;
+  border-radius: var(--pill-radius);
+  box-shadow: var(--glow-tron-soft);
+  text-align: center;
+}
+.lit-total-stat .lit-total-num { font-size: 32px; line-height: 1; display: block; }
+.lit-total-stat .lit-total-label { font-size: 10px; text-transform: uppercase; letter-spacing: 0.1em; margin-top: 4px; opacity: 0.85; }
+.lit-substats {
+  display: flex;
+  gap: 14px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--c-text-light-soft);
+  letter-spacing: 0.02em;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+.lit-substat-num { color: var(--c-text-light); font-weight: 600; }
+.lit-substat-sep { color: var(--c-border-dark); }
+
+/* Mode 3 disclaimer */
+.lit-mode3-note {
+  font-style: italic;
+  font-size: 11px;
+  color: var(--c-text-light-soft);
+  opacity: 0.75;
+  line-height: 1.5;
+  margin: -4px 0 12px 0;
+  padding: 0 2px;
+}
+
+/* Thesis badge */
+.lit-thesis-chip {
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 600;
+  background: rgba(180,140,255,0.12);
+  color: var(--c-lilac);
+  border: 1px solid rgba(180,140,255,0.3);
+  font-family: var(--font-mono);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* ── Patent rendering ───────── */
+.lit-patent-chip {
+  padding: 3px 9px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 800;
+  background: var(--c-lilac);
+  color: var(--c-ink-dark);
+  border: 1px solid var(--c-lilac);
+  font-family: var(--font-display);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.lit-patent-chip::before {
+  content: "\1F6E1";
+  font-size: 11px;
+  line-height: 1;
+}
+.lit-card.lit-patent-card { border-left: 3px solid var(--c-lilac); }
+.lit-patent-title-de {
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-style: italic;
+  color: var(--c-text-light-soft);
+  line-height: 1.35;
+  margin: -2px 0 6px 0;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.lit-patent-number {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  background: rgba(180,140,255,0.10);
+  color: var(--c-lilac);
+  border: 1px solid rgba(180,140,255,0.28);
+  letter-spacing: 0.02em;
+  margin-right: 8px;
+}
+.lit-patent-attyref {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--c-text-light-soft);
+  opacity: 0.75;
+  letter-spacing: 0.02em;
+}
+.lit-jur-chip {
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 600;
+  font-family: var(--font-mono);
+  letter-spacing: 0.04em;
+  border: 1px solid var(--c-border-dark);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.lit-jur-chip .lit-jur-jx { font-weight: 800; letter-spacing: 0.08em; }
+.lit-jur-chip .lit-jur-dot { opacity: 0.5; }
+.lit-jur-chip.jur-granted {
+  background: rgba(165,232,94,0.13);
+  color: var(--c-lime);
+  border-color: rgba(165,232,94,0.32);
+}
+.lit-jur-chip.jur-pending {
+  background: rgba(224,126,46,0.12);
+  color: var(--orange);
+  border-color: rgba(224,126,46,0.30);
+}
+.lit-jur-chip.jur-ceased {
+  background: rgba(255,255,255,0.04);
+  color: var(--c-text-light-soft);
+  border-color: var(--c-border-dark);
+  opacity: 0.85;
+}
+.lit-jur-more {
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 600;
+  font-family: var(--font-mono);
+  color: var(--c-text-light-soft);
+  border: 1px dashed var(--c-border-dark);
+  background: transparent;
+  letter-spacing: 0.02em;
+}
+.lit-patent-family {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--c-border-dark);
+}
+.lit-patent-family-title {
+  font-family: var(--font-display);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--c-text-light-soft);
+  margin-bottom: 8px;
+}
+.lit-patent-family table { width: 100%; border-collapse: collapse; font-size: 11px; }
+.lit-patent-family th,
+.lit-patent-family td {
+  text-align: left;
+  padding: 6px 8px;
+  border-bottom: 1px solid var(--c-border-dark);
+  vertical-align: top;
+  font-family: var(--font-mono);
+  color: var(--c-text-light);
+}
+.lit-patent-family th {
+  color: var(--c-text-light-soft);
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 9.5px;
+  letter-spacing: 0.08em;
+  font-family: var(--font-display);
+}
+.lit-patent-family td.lit-patent-fam-note {
+  font-family: var(--font-body);
+  font-style: italic;
+  color: var(--c-text-light-soft);
+  font-size: 10.5px;
+}
+.lit-patent-family a { color: var(--c-tron); text-decoration: none; }
+.lit-patent-family a:hover { text-decoration: underline; }
+.lit-patent-number-line { margin-bottom: 8px; display: flex; align-items: center; flex-wrap: wrap; gap: 4px 8px; }
+.lit-card-meta-label {
+  color: var(--c-text-light-soft);
+  text-transform: uppercase;
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  font-weight: 600;
+  margin-right: 4px;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <div class="page-header">
+    <div class="logo">CH</div>
+    <div>
+      <div class="title">Cubert Hyperspectral</div>
+      <div class="sub">Citations Index</div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════ CITATIONS (PROJ-025) ══ -->
+  <div class="lit-hero">
+    <div class="lit-hero-text">
+      <div class="lit-hero-title">Citations</div>
+      <div class="lit-hero-blurb" id="lit-hero-blurb">
+        A curated index of Cubert-related publications spanning our working fields — from
+        peer-reviewed customer research and academic theses to the methodology lineage built
+        on Cubert's foundational snapshot-HSI papers.
+      </div>
+    </div>
+    <div class="lit-hero-stats">
+      <div class="lit-total-stat">
+        <span class="lit-total-num" id="lit-grand-total">—</span>
+        <div class="lit-total-label">Total Citations</div>
+      </div>
+      <div class="lit-substats" id="lit-substats">
+        <span><span class="lit-substat-num" id="lit-sub-direct">—</span> Direct Use</span>
+        <span class="lit-substat-sep">·</span>
+        <span><span class="lit-substat-num" id="lit-sub-lineage">—</span> Lineage</span>
+        <span class="lit-substat-sep">·</span>
+        <span><span class="lit-substat-num" id="lit-sub-conference">—</span> Posters</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="lit-founder-callout" id="lit-founder-callout">
+    <strong>Snapshot hyperspectral imaging methodology</strong> was first published by Cubert
+    in 2013 (Jung et&nbsp;al.) and 2014 (Michels &amp; Heine). The 700+&nbsp;papers in the
+    Methodology Lineage mode trace their citation graph back to those foundational works.
+  </div>
+
+  <!-- 3-mode segmented toggle -->
+  <div class="lit-mode-toggle" id="lit-mode-toggle">
+    <button class="lit-mode-btn active" data-mode="direct" onclick="setLitMode('direct')">
+      <span>Direct Product Use<span class="lit-mode-sub">Papers using Cubert cameras</span></span>
+      <span class="lit-mode-count" id="lit-mode-count-direct">—</span>
+    </button>
+    <button class="lit-mode-btn" data-mode="lineage" onclick="setLitMode('lineage')">
+      <span>Methodology Lineage<span class="lit-mode-sub">Papers citing Aasen 2015 / 2018</span></span>
+      <span class="lit-mode-count" id="lit-mode-count-lineage">—</span>
+    </button>
+    <button class="lit-mode-btn" data-mode="conference" onclick="setLitMode('conference')">
+      <span>Posters &amp; Presentations<span class="lit-mode-sub">Conference proceedings</span></span>
+      <span class="lit-mode-count" id="lit-mode-count-conference">—</span>
+    </button>
+  </div>
+
+  <img id="lit-cluster-banner" class="lit-cluster-banner" style="display:none" alt="" />
+
+  <div class="lit-controls">
+    <!-- Mode-specific filter rows (lineage / conference); hidden in Direct mode -->
+    <div class="lit-pill-row" id="lit-mode-filter-row-1" style="display:none"></div>
+    <div class="lit-pill-row" id="lit-mode-filter-row-2" style="display:none"></div>
+
+    <!-- Document-type filter (direct mode only): Papers vs Patents -->
+    <div class="lit-pill-row" id="lit-doctype-row" style="display:none"></div>
+
+    <!-- Relationship-to-Cubert filter (direct + conference modes) -->
+    <div class="lit-pill-row" id="lit-relationship-row" style="display:none"></div>
+
+    <!-- Type filter (direct mode): Article vs Thesis -->
+    <div class="lit-pill-row" id="lit-type-row" style="display:none"></div>
+
+    <div class="lit-pill-row" id="lit-cluster-pills"></div>
+    <div class="lit-pill-row" id="lit-subtag-pills" style="display:none"></div>
+
+    <div class="lit-toolbar">
+      <input type="text" id="lit-search" class="lit-search" placeholder="Search title, authors, or journal…" />
+      <span class="lit-toolbar-label">Year</span>
+      <select id="lit-year-min" class="lit-select" title="Earliest year"></select>
+      <span style="color:var(--c-text-light-soft);font-size:12px">–</span>
+      <select id="lit-year-max" class="lit-select" title="Latest year"></select>
+      <span class="lit-toolbar-label">Sort</span>
+      <select id="lit-sort" class="lit-select">
+        <option value="year-desc">Year (newest first)</option>
+        <option value="year-asc">Year (oldest first)</option>
+        <option value="cluster">Cluster (A–Z)</option>
+        <option value="product">Product (A–Z)</option>
+      </select>
+      <button class="lit-reset-btn" onclick="resetLitFilters()">Reset</button>
+    </div>
+  </div>
+
+  <div class="lit-mode3-note" id="lit-mode3-note" style="display:none">
+    Note: This list is not exhaustive. Many Cubert posters and conference presentations live
+    in internal archives and conference proceedings beyond the public web. Contact Andras Jung
+    for the full archive.
+  </div>
+
+  <div class="lit-results-meta" id="lit-results-meta">—</div>
+  <div class="lit-list" id="lit-list"></div>
+
+</div>
+
+<script>
+// ─── HELPERS ──────────────────────────────────────────────────────────────
+function escHtml(str) {
+  return String(str).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+function escAttr(s) {
+  return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/'/g, '&#39;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+
+// ─── CITATIONS — 3 modes: direct / lineage / conference ─────
+const LIT_CLUSTERS = ['Agriculture', 'Environmental', 'Medical', 'Defense', 'Industrial', 'R&D'];
+const LIT_MEDICAL_SUBTAGS = ['Dermatology', 'Surgical', 'Retina', 'BloodPerfusion', 'Histology'];
+const LIT_MEDICAL_BANNERS = {
+  'Dermatology':    'Medical Dermatiskopie.png',
+  'Surgical':       'Medical Hypervision Surgical.png',
+  'Retina':         'Medical Retina.png',
+  'BloodPerfusion': 'Medical Blood Perfusion#.png',
+  'Histology':      null,
+};
+const LIT_MEDICAL_OVERVIEW = 'Medical Overview.png';
+
+// Standalone build: data files live next to this HTML in the data/ folder.
+const LIT_MODE_PATHS = {
+  direct:     'data/papers.json',
+  lineage:    'data/citation_tree.json',
+  conference: 'data/conference_literature.json',
+};
+const LIT_MODE_LABELS = {
+  direct:     'papers',
+  lineage:    'papers',
+  conference: 'entries',
+};
+
+const LIT_CONF_FAMILIES = [
+  { key: 'SPIE',         label: 'SPIE',         match: c => /^SPIE/i.test(c) },
+  { key: 'ISPRS',        label: 'ISPRS',        match: c => /ISPRS/i.test(c) },
+  { key: 'DGPF',         label: 'DGPF',         match: c => /DGPF/i.test(c) },
+  { key: 'EGU',          label: 'EGU',          match: c => /^EGU/i.test(c) },
+  { key: 'SmallSat',     label: 'SmallSat',     match: c => /SmallSat/i.test(c) || /Small Satellites/i.test(c) },
+  { key: 'HSI',          label: 'HSI',          match: c => /^HSI\b/i.test(c) || /Hyperspectral Imaging Conference/i.test(c) },
+  { key: 'Hungarian',    label: 'Hungarian',    match: c => /Hungarian|Debrecen|NAIK|Kutatoi|Pflanzenbau|Synergy in the Technical/i.test(c) },
+  { key: 'CBA-Precisao', label: 'CBA-Precisao', match: c => /Agricultura de Precis/i.test(c) || /CBA-Precisao/i.test(c) },
+];
+
+const litCache = { direct: null, lineage: null, conference: null };
+
+const LIT_RELATIONSHIP_KEYS = ['used', 'compared', 'mentioned'];
+const LIT_RELATIONSHIP_LABELS = {
+  used:      'Used',
+  compared:  'Compared',
+  mentioned: 'Mentioned',
+};
+
+const litState = {
+  mode:    'direct',
+  cluster: 'All',
+  subtag:  'All',
+  anchor:  'All',
+  hardware:'All',
+  kind:    'All',
+  confFamily:'All',
+  relationship:'All',
+  pubType: 'All',
+  docType: 'All',
+  search:  '',
+  yearMin: null,
+  yearMax: null,
+  sort:    'year-desc',
+  expanded: new Set(),
+};
+
+function litCurrentData() { return litCache[litState.mode] || []; }
+
+async function loadLiterature() {
+  await loadLitMode(litState.mode);
+  if (!loadLiterature._wired) {
+    loadLiterature._wired = true;
+    document.getElementById('lit-search').addEventListener('input', e => {
+      litState.search = e.target.value.trim().toLowerCase();
+      renderLitList();
+    });
+    document.getElementById('lit-year-min').addEventListener('change', e => {
+      litState.yearMin = parseInt(e.target.value, 10);
+      if (litState.yearMin > litState.yearMax) {
+        litState.yearMax = litState.yearMin;
+        document.getElementById('lit-year-max').value = String(litState.yearMax);
+      }
+      renderLitList();
+    });
+    document.getElementById('lit-year-max').addEventListener('change', e => {
+      litState.yearMax = parseInt(e.target.value, 10);
+      if (litState.yearMax < litState.yearMin) {
+        litState.yearMin = litState.yearMax;
+        document.getElementById('lit-year-min').value = String(litState.yearMin);
+      }
+      renderLitList();
+    });
+    document.getElementById('lit-sort').addEventListener('change', e => {
+      litState.sort = e.target.value;
+      renderLitList();
+    });
+  }
+}
+
+async function loadLitMode(mode) {
+  const listEl = document.getElementById('lit-list');
+  const metaEl = document.getElementById('lit-results-meta');
+
+  if (litCache[mode] === null) {
+    if (listEl) listEl.innerHTML = `<div class="lit-empty"><div class="lit-empty-title">Loading…</div><div>Fetching ${escHtml(mode)} corpus</div></div>`;
+    try {
+      const resp = await fetch(LIT_MODE_PATHS[mode]);
+      if (!resp.ok) throw new Error('HTTP ' + resp.status);
+      litCache[mode] = await resp.json();
+    } catch (e) {
+      litCache[mode] = [];
+      if (listEl) listEl.innerHTML = `<div class="lit-empty"><div class="lit-empty-title">Could not load ${escHtml(mode)} corpus</div><div>${escHtml(String(e))}</div><div style="margin-top:14px;font-size:11px;opacity:0.7">If you opened this file directly from disk, browsers block local JSON loads. Serve via HTTP (e.g. <code>python -m http.server</code>) or publish to GitHub Pages.</div></div>`;
+      if (metaEl) metaEl.textContent = '0';
+      return;
+    }
+  }
+
+  updateLitModeCounts();
+
+  const data = litCache[mode];
+  updateLitHeroStats();
+
+  const years = data.map(p => p.year).filter(y => Number.isFinite(y));
+  const yMinSel = document.getElementById('lit-year-min');
+  const yMaxSel = document.getElementById('lit-year-max');
+  if (years.length) {
+    const yMin = Math.min(...years), yMax = Math.max(...years);
+    litState.yearMin = yMin;
+    litState.yearMax = yMax;
+    const yearOpts = [];
+    for (let y = yMin; y <= yMax; y++) yearOpts.push(`<option value="${y}">${y}</option>`);
+    yMinSel.innerHTML = yearOpts.join('');
+    yMaxSel.innerHTML = yearOpts.join('');
+    yMinSel.value = String(yMin);
+    yMaxSel.value = String(yMax);
+  }
+
+  renderLitModeFilterRows();
+  renderLitDocTypeRow();
+  renderLitRelationshipRow();
+  renderLitTypeRow();
+  renderLitClusterPills();
+  renderLitSubtagPills();
+  updateLitBanner();
+  updateLitMode3Note();
+  renderLitList();
+}
+
+function setLitMode(mode) {
+  if (mode === litState.mode) return;
+  litState.mode = mode;
+  litState.cluster = 'All';
+  litState.subtag = 'All';
+  litState.anchor = 'All';
+  litState.hardware = 'All';
+  litState.kind = 'All';
+  litState.confFamily = 'All';
+  litState.relationship = 'All';
+  litState.pubType = 'All';
+  litState.docType = 'All';
+  litState.expanded.clear();
+  document.querySelectorAll('.lit-mode-btn').forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.mode === mode);
+  });
+  loadLitMode(mode);
+}
+
+function updateLitModeCounts() {
+  ['direct', 'lineage', 'conference'].forEach(m => {
+    const el = document.getElementById('lit-mode-count-' + m);
+    if (litCache[m] !== null) {
+      if (el) el.textContent = litCache[m].length;
+    } else if (el && el.textContent === '—') {
+      fetch(LIT_MODE_PATHS[m])
+        .then(r => r.ok ? r.json() : [])
+        .then(json => { litCache[m] = json; el.textContent = json.length; updateLitHeroStats(); })
+        .catch(() => { /* leave as — */ });
+    }
+  });
+  updateLitHeroStats();
+}
+
+function updateLitHeroStats() {
+  const counts = { direct: null, lineage: null, conference: null };
+  let total = 0;
+  let anyKnown = false;
+  ['direct', 'lineage', 'conference'].forEach(m => {
+    if (litCache[m] !== null) {
+      counts[m] = litCache[m].length;
+      total += counts[m];
+      anyKnown = true;
+    }
+  });
+  const totalEl = document.getElementById('lit-grand-total');
+  if (totalEl) totalEl.textContent = anyKnown ? total : '—';
+  const sd = document.getElementById('lit-sub-direct');
+  const sl = document.getElementById('lit-sub-lineage');
+  const sc = document.getElementById('lit-sub-conference');
+  if (sd) sd.textContent = counts.direct     != null ? counts.direct     : '—';
+  if (sl) sl.textContent = counts.lineage    != null ? counts.lineage    : '—';
+  if (sc) sc.textContent = counts.conference != null ? counts.conference : '—';
+}
+
+function updateLitMode3Note() {
+  const el = document.getElementById('lit-mode3-note');
+  if (!el) return;
+  el.style.display = litState.mode === 'conference' ? 'block' : 'none';
+}
+
+function renderLitModeFilterRows() {
+  const r1 = document.getElementById('lit-mode-filter-row-1');
+  const r2 = document.getElementById('lit-mode-filter-row-2');
+  if (!r1 || !r2) return;
+
+  if (litState.mode === 'lineage') {
+    const data = litCache.lineage || [];
+    const anchorCounts = {};
+    data.forEach(d => { const a = d.cited_anchor || 'unknown'; anchorCounts[a] = (anchorCounts[a] || 0) + 1; });
+    const anchors = Object.keys(anchorCounts).sort();
+    r1.innerHTML =
+      `<span class="lit-filter-row-label">Cited anchor</span>` +
+      `<button class="lit-subpill ${litState.anchor === 'All' ? 'active' : ''}" onclick="setLitAnchor('All')">All (${data.length})</button> ` +
+      anchors.map(a =>
+        `<button class="lit-subpill ${litState.anchor === a ? 'active' : ''}" onclick="setLitAnchor('${escAttr(a)}')">${escHtml(a)} (${anchorCounts[a]})</button>`
+      ).join(' ');
+    r1.style.display = 'flex';
+
+    const hwCounts = { Cubert: 0, Other: 0, Unknown: 0 };
+    data.forEach(d => {
+      const v = d.uses_cubert_hardware;
+      if (v === true || v === 'true' || v === 'Cubert')        hwCounts.Cubert += 1;
+      else if (v === false || v === 'false' || v === 'Other')  hwCounts.Other  += 1;
+      else                                                     hwCounts.Unknown += 1;
+    });
+    r2.innerHTML =
+      `<span class="lit-filter-row-label">Hardware</span>` +
+      `<button class="lit-subpill ${litState.hardware === 'All' ? 'active' : ''}" onclick="setLitHardware('All')">Any (${data.length})</button> ` +
+      `<button class="lit-subpill ${litState.hardware === 'Cubert' ? 'active' : ''}" onclick="setLitHardware('Cubert')">Cubert (${hwCounts.Cubert})</button> ` +
+      `<button class="lit-subpill ${litState.hardware === 'Other' ? 'active' : ''}" onclick="setLitHardware('Other')" title="Specim · Headwall · Resonon · IMEC etc.">Other (${hwCounts.Other})</button> ` +
+      `<button class="lit-subpill ${litState.hardware === 'Unknown' ? 'active' : ''}" onclick="setLitHardware('Unknown')">Unknown (${hwCounts.Unknown})</button>`;
+    r2.style.display = 'flex';
+  } else if (litState.mode === 'conference') {
+    const data = litCache.conference || [];
+    const kindCounts = {};
+    data.forEach(d => { const k = d.kind || 'unknown'; kindCounts[k] = (kindCounts[k] || 0) + 1; });
+    const kindLabels = {
+      'proceedings_paper': 'Proceedings paper',
+      'oral_presentation': 'Oral presentation',
+      'abstract':          'Abstract',
+      'poster':            'Poster',
+      'unknown':           'Unknown',
+    };
+    const kinds = Object.keys(kindCounts).filter(k => kindCounts[k] > 0).sort();
+    r1.innerHTML =
+      `<span class="lit-filter-row-label">Type</span>` +
+      `<button class="lit-subpill ${litState.kind === 'All' ? 'active' : ''}" onclick="setLitKind('All')">All (${data.length})</button> ` +
+      kinds.map(k =>
+        `<button class="lit-subpill ${litState.kind === k ? 'active' : ''}" onclick="setLitKind('${escAttr(k)}')">${escHtml(kindLabels[k] || k)} (${kindCounts[k]})</button>`
+      ).join(' ');
+    r1.style.display = 'flex';
+
+    const famCounts = {};
+    data.forEach(d => {
+      const fam = litConfFamily(d.conference || '');
+      famCounts[fam] = (famCounts[fam] || 0) + 1;
+    });
+    const orderedFams = LIT_CONF_FAMILIES.map(f => f.key).filter(k => famCounts[k] > 0);
+    Object.keys(famCounts).sort().forEach(k => {
+      if (!orderedFams.includes(k)) orderedFams.push(k);
+    });
+    r2.innerHTML =
+      `<span class="lit-filter-row-label">Conference family</span>` +
+      `<button class="lit-subpill ${litState.confFamily === 'All' ? 'active' : ''}" onclick="setLitConfFamily('All')">All (${data.length})</button> ` +
+      orderedFams.map(f =>
+        `<button class="lit-subpill ${litState.confFamily === f ? 'active' : ''}" onclick="setLitConfFamily('${escAttr(f)}')">${escHtml(f)} (${famCounts[f]})</button>`
+      ).join(' ');
+    r2.style.display = 'flex';
+  } else {
+    r1.style.display = 'none'; r1.innerHTML = '';
+    r2.style.display = 'none'; r2.innerHTML = '';
+  }
+}
+
+function litConfFamily(confStr) {
+  if (!confStr) return 'Other';
+  for (const f of LIT_CONF_FAMILIES) {
+    if (f.match(confStr)) return f.key;
+  }
+  return 'Other';
+}
+
+function renderLitRelationshipRow() {
+  const el = document.getElementById('lit-relationship-row');
+  if (!el) return;
+  if (litState.mode !== 'direct' && litState.mode !== 'conference') {
+    el.style.display = 'none';
+    el.innerHTML = '';
+    return;
+  }
+  const data = litCurrentData();
+  const counts = {};
+  data.forEach(p => {
+    const r = p.relationship_to_cubert || 'unknown';
+    counts[r] = (counts[r] || 0) + 1;
+  });
+  const anyPill = `<button class="lit-subpill ${litState.relationship === 'All' ? 'active' : ''}" onclick="setLitRelationship('All')">Any (${data.length})</button>`;
+  const keyPills = LIT_RELATIONSHIP_KEYS
+    .filter(k => (counts[k] || 0) > 0)
+    .map(k => {
+      const label = LIT_RELATIONSHIP_LABELS[k] || k;
+      return `<button class="lit-subpill ${litState.relationship === k ? 'active' : ''}" onclick="setLitRelationship('${escAttr(k)}')">${escHtml(label)} (${counts[k]})</button>`;
+    }).join(' ');
+  el.innerHTML = `<span class="lit-filter-row-label">Relationship</span>${anyPill} ${keyPills}`;
+  el.style.display = 'flex';
+}
+
+function setLitRelationship(r) {
+  litState.relationship = r;
+  renderLitRelationshipRow();
+  renderLitList();
+}
+
+function litDocType(p) { return p.document_type === 'patent' ? 'patent' : 'paper'; }
+
+function renderLitDocTypeRow() {
+  const el = document.getElementById('lit-doctype-row');
+  if (!el) return;
+  if (litState.mode !== 'direct') {
+    el.style.display = 'none';
+    el.innerHTML = '';
+    return;
+  }
+  const data = litCurrentData();
+  const patentDocs = data.filter(p => litDocType(p) === 'patent');
+  const patentFamilies = patentDocs.length;
+  const paperCount = data.length - patentFamilies;
+  const patentCount = patentDocs.reduce((sum, p) => sum + (Array.isArray(p.family) && p.family.length > 0 ? p.family.length : 1), 0);
+  if (patentFamilies === 0) {
+    el.style.display = 'none';
+    el.innerHTML = '';
+    return;
+  }
+  const cls = v => `lit-subpill ${litState.docType === v ? 'active' : ''}`;
+  const patentLabel = patentCount === patentFamilies
+    ? `Patents (${patentCount})`
+    : `Patents (${patentCount} across ${patentFamilies} families)`;
+  el.innerHTML =
+    `<span class="lit-filter-row-label">Document</span>` +
+    `<button class="${cls('All')}" onclick="setLitDocType('All')">All (${data.length})</button> ` +
+    `<button class="${cls('paper')}" onclick="setLitDocType('paper')">Papers (${paperCount})</button> ` +
+    `<button class="${cls('patent')}" onclick="setLitDocType('patent')">${patentLabel}</button>`;
+  el.style.display = 'flex';
+}
+
+function setLitDocType(t) {
+  litState.docType = t;
+  renderLitDocTypeRow();
+  renderLitList();
+}
+
+function renderLitTypeRow() {
+  const el = document.getElementById('lit-type-row');
+  if (!el) return;
+  if (litState.mode !== 'direct') {
+    el.style.display = 'none';
+    el.innerHTML = '';
+    return;
+  }
+  const data = litCurrentData();
+  const thesisCount  = data.filter(p => p.is_thesis === true).length;
+  const articleCount = data.length - thesisCount;
+  if (thesisCount === 0) {
+    el.style.display = 'none';
+    el.innerHTML = '';
+    return;
+  }
+  const cls = v => `lit-subpill ${litState.pubType === v ? 'active' : ''}`;
+  el.innerHTML =
+    `<span class="lit-filter-row-label">Type</span>` +
+    `<button class="${cls('All')}" onclick="setLitPubType('All')">Any (${data.length})</button> ` +
+    `<button class="${cls('article')}" onclick="setLitPubType('article')">Article (${articleCount})</button> ` +
+    `<button class="${cls('thesis')}" onclick="setLitPubType('thesis')">Thesis (${thesisCount})</button>`;
+  el.style.display = 'flex';
+}
+
+function setLitPubType(t) {
+  litState.pubType = t;
+  renderLitTypeRow();
+  renderLitList();
+}
+
+function renderLitClusterPills() {
+  const el = document.getElementById('lit-cluster-pills');
+  if (!el) return;
+  const data = litCurrentData();
+  const counts = {};
+  data.forEach(p => { counts[p.cluster] = (counts[p.cluster] || 0) + 1; });
+  const allPill = `<button class="lit-pill ${litState.cluster === 'All' ? 'active' : ''}" onclick="setLitCluster('All')">All <span class="lit-pill-count">${data.length}</span></button>`;
+  const clusterPills = LIT_CLUSTERS.map(c => {
+    const n = counts[c] || 0;
+    const safeId = c.replace(/&/g, '');
+    const attrSafe = escAttr(c);
+    return `<button class="lit-pill ${litState.cluster === c ? 'active' : ''}" onclick="setLitCluster('${attrSafe}')" data-cluster="${safeId}">${escHtml(c)} <span class="lit-pill-count">${n}</span></button>`;
+  }).join('');
+  el.innerHTML = allPill + clusterPills;
+}
+
+function renderLitSubtagPills() {
+  const el = document.getElementById('lit-subtag-pills');
+  if (!el) return;
+  if (litState.mode !== 'direct' || litState.cluster !== 'Medical') {
+    el.style.display = 'none';
+    el.innerHTML = '';
+    return;
+  }
+  const data = litCurrentData();
+  const medicalPapers = data.filter(p => p.cluster === 'Medical');
+  const counts = {};
+  medicalPapers.forEach(p => {
+    (p.subtags || []).forEach(s => { counts[s] = (counts[s] || 0) + 1; });
+  });
+  const allPill = `<button class="lit-subpill ${litState.subtag === 'All' ? 'active' : ''}" onclick="setLitSubtag('All')">All Medical (${medicalPapers.length})</button>`;
+  const subPills = LIT_MEDICAL_SUBTAGS.map(s => {
+    const n = counts[s] || 0;
+    return `<button class="lit-subpill ${litState.subtag === s ? 'active' : ''}" onclick="setLitSubtag('${escAttr(s)}')">${escHtml(s)} (${n})</button>`;
+  }).join(' ');
+  el.innerHTML = allPill + ' ' + subPills;
+  el.style.display = 'flex';
+}
+
+function setLitCluster(c) {
+  litState.cluster = c;
+  litState.subtag = 'All';
+  renderLitClusterPills();
+  renderLitSubtagPills();
+  updateLitBanner();
+  renderLitList();
+}
+
+function setLitSubtag(s) {
+  litState.subtag = s;
+  renderLitSubtagPills();
+  updateLitBanner();
+  renderLitList();
+}
+
+function setLitAnchor(a)      { litState.anchor = a;      renderLitModeFilterRows(); renderLitList(); }
+function setLitHardware(h)    { litState.hardware = h;    renderLitModeFilterRows(); renderLitList(); }
+function setLitKind(k)        { litState.kind = k;        renderLitModeFilterRows(); renderLitList(); }
+function setLitConfFamily(f)  { litState.confFamily = f;  renderLitModeFilterRows(); renderLitList(); }
+
+function updateLitBanner() {
+  const banner = document.getElementById('lit-cluster-banner');
+  if (!banner) return;
+  if (litState.mode !== 'direct' || litState.cluster !== 'Medical') {
+    banner.style.display = 'none';
+    banner.src = '';
+    return;
+  }
+  let img = LIT_MEDICAL_OVERVIEW;
+  if (litState.subtag !== 'All' && LIT_MEDICAL_BANNERS[litState.subtag]) {
+    img = LIT_MEDICAL_BANNERS[litState.subtag];
+  }
+  // Standalone build: banners live next to this HTML in the banners/ folder.
+  banner.src = 'banners/' + encodeURIComponent(img);
+  banner.alt = 'Medical · ' + (litState.subtag === 'All' ? 'Overview' : litState.subtag);
+  banner.onerror = () => { banner.style.display = 'none'; };
+  banner.style.display = 'block';
+}
+
+function resetLitFilters() {
+  litState.cluster = 'All';
+  litState.subtag = 'All';
+  litState.anchor = 'All';
+  litState.hardware = 'All';
+  litState.kind = 'All';
+  litState.confFamily = 'All';
+  litState.relationship = 'All';
+  litState.pubType = 'All';
+  litState.docType = 'All';
+  litState.search = '';
+  document.getElementById('lit-search').value = '';
+  const data = litCurrentData();
+  if (data.length) {
+    const years = data.map(p => p.year).filter(y => Number.isFinite(y));
+    if (years.length) {
+      litState.yearMin = Math.min(...years);
+      litState.yearMax = Math.max(...years);
+      document.getElementById('lit-year-min').value = String(litState.yearMin);
+      document.getElementById('lit-year-max').value = String(litState.yearMax);
+    }
+  }
+  litState.sort = 'year-desc';
+  document.getElementById('lit-sort').value = 'year-desc';
+  litState.expanded.clear();
+  renderLitModeFilterRows();
+  renderLitDocTypeRow();
+  renderLitRelationshipRow();
+  renderLitTypeRow();
+  renderLitClusterPills();
+  renderLitSubtagPills();
+  updateLitBanner();
+  renderLitList();
+}
+
+function litHardwareCategory(p) {
+  const v = p.uses_cubert_hardware;
+  if (v === true || v === 'true' || v === 'Cubert')       return 'Cubert';
+  if (v === false || v === 'false' || v === 'Other')      return 'Other';
+  return 'Unknown';
+}
+
+function filterLitPapers() {
+  const data = litCurrentData();
+  return data.filter(p => {
+    if (litState.cluster !== 'All' && p.cluster !== litState.cluster) return false;
+    if (litState.mode === 'direct' && litState.cluster === 'Medical' && litState.subtag !== 'All') {
+      if (!(p.subtags || []).includes(litState.subtag)) return false;
+    }
+    if (litState.mode === 'lineage') {
+      if (litState.anchor !== 'All' && p.cited_anchor !== litState.anchor) return false;
+      if (litState.hardware !== 'All' && litHardwareCategory(p) !== litState.hardware) return false;
+    }
+    if (litState.mode === 'conference') {
+      if (litState.kind !== 'All' && p.kind !== litState.kind) return false;
+      if (litState.confFamily !== 'All' && litConfFamily(p.conference || '') !== litState.confFamily) return false;
+    }
+    if ((litState.mode === 'direct' || litState.mode === 'conference') && litState.relationship !== 'All') {
+      if ((p.relationship_to_cubert || '') !== litState.relationship) return false;
+    }
+    if (litState.mode === 'direct' && litState.pubType !== 'All') {
+      const isThesis = p.is_thesis === true;
+      if (litState.pubType === 'thesis'  && !isThesis) return false;
+      if (litState.pubType === 'article' &&  isThesis) return false;
+    }
+    if (litState.mode === 'direct' && litState.docType !== 'All') {
+      if (litDocType(p) !== litState.docType) return false;
+    }
+    if (Number.isFinite(litState.yearMin) && p.year < litState.yearMin) return false;
+    if (Number.isFinite(litState.yearMax) && p.year > litState.yearMax) return false;
+    if (litState.search) {
+      const peopleField = p.authors || p.presenters || '';
+      const venueField  = p.journal || p.conference || '';
+      const hay = ((p.title || '') + ' ' + peopleField + ' ' + venueField + ' ' + (p.location || '')).toLowerCase();
+      if (!hay.includes(litState.search)) return false;
+    }
+    return true;
+  });
+}
+
+function sortLitPapers(arr) {
+  const sorted = arr.slice();
+  switch (litState.sort) {
+    case 'year-asc':  sorted.sort((a, b) => (a.year || 0) - (b.year || 0)); break;
+    case 'cluster':   sorted.sort((a, b) => (a.cluster || '').localeCompare(b.cluster || '') || (b.year || 0) - (a.year || 0)); break;
+    case 'product':   sorted.sort((a, b) => (a.product || '').localeCompare(b.product || '') || (b.year || 0) - (a.year || 0)); break;
+    case 'year-desc':
+    default:          sorted.sort((a, b) => (b.year || 0) - (a.year || 0));
+  }
+  return sorted;
+}
+
+function renderLitList() {
+  const listEl = document.getElementById('lit-list');
+  const metaEl = document.getElementById('lit-results-meta');
+  if (!listEl || !metaEl) return;
+  const data = litCurrentData();
+  const filtered = sortLitPapers(filterLitPapers());
+  const noun = LIT_MODE_LABELS[litState.mode] || 'entries';
+  metaEl.innerHTML = `<strong>${filtered.length}</strong> of ${data.length} ${noun}`;
+
+  if (!filtered.length) {
+    listEl.innerHTML = `
+      <div class="lit-empty">
+        <div class="lit-empty-title">No ${escHtml(noun)} match these filters.</div>
+        <div>Try clearing a filter or hitting Reset.</div>
+      </div>`;
+    return;
+  }
+
+  const renderer = litState.mode === 'lineage'    ? renderLitLineageCard
+                 : litState.mode === 'conference' ? renderLitConferenceCard
+                 : renderLitDirectCard;
+  listEl.innerHTML = filtered.map(p => renderer(p)).join('');
+}
+
+function litComparisonChip(p) {
+  return p.relationship_to_cubert === 'compared'
+    ? '<span class="lit-vs-chip" title="Vendor benchmark — compared against another hyperspectral system">vs.</span>'
+    : '';
+}
+
+function renderLitDirectCard(p) {
+  if (litDocType(p) === 'patent') return renderLitPatentCard(p);
+  const safeCluster = (p.cluster || '').replace(/&/g, '');
+  const subtagChips = (p.subtags || []).map(s => `<span class="lit-subtag-chip">${escHtml(s)}</span>`).join('');
+  const productChip = p.product ? `<span class="lit-product-chip">${escHtml(p.product)}</span>` : '';
+  const compareChip = litComparisonChip(p);
+  const thesisChip  = p.is_thesis === true ? '<span class="lit-thesis-chip" title="PhD or MSc dissertation">Thesis</span>' : '';
+  const unverified = p.verified === false ? '<span class="lit-unverified-badge">Unverified</span>' : '';
+  const expanded = litState.expanded.has(p.id);
+  const hasUrl = p.url && p.url !== '#';
+  const titleHtml = hasUrl
+    ? `<a href="${escAttr(p.url)}" target="_blank" rel="noopener noreferrer">${escHtml(p.title || '(untitled)')}</a>`
+    : escHtml(p.title || '(untitled)');
+  const doiHtml = p.doi
+    ? `<a class="lit-doi" href="https://doi.org/${escAttr(p.doi)}" target="_blank" rel="noopener noreferrer">doi:${escHtml(p.doi)}</a>`
+    : '<span class="lit-doi" style="opacity:0.5">no DOI</span>';
+  const summary = p.summary || '';
+  const showToggle = summary.length > 180;
+
+  return `
+    <div class="lit-card" data-paper-id="${escAttr(p.id)}">
+      <div class="lit-card-title">${titleHtml}</div>
+      <div class="lit-card-meta">
+        ${escHtml(p.authors || '—')}<span class="lit-meta-sep">·</span>
+        ${p.year || '—'}<span class="lit-meta-sep">·</span>
+        <em>${escHtml(p.journal || '—')}</em>
+      </div>
+      <div class="lit-card-chips">
+        <span class="lit-cluster-chip cluster-${safeCluster}">${escHtml(p.cluster || '—')}</span>
+        ${thesisChip}
+        ${compareChip}
+        ${subtagChips}
+        ${productChip}
+        ${unverified}
+      </div>
+      <div class="lit-card-summary ${expanded ? 'expanded' : ''}" id="lit-summary-${escAttr(p.id)}">${escHtml(summary)}</div>
+      <div class="lit-card-foot">
+        ${doiHtml}
+        ${showToggle ? `<button class="lit-card-toggle" onclick="toggleLitSummary('${escAttr(p.id)}')">${expanded ? 'Show less' : 'Show more'}</button>` : '<span></span>'}
+      </div>
+    </div>`;
+}
+
+function renderLitPatentCard(p) {
+  const safeCluster = (p.cluster || '').replace(/&/g, '');
+  const subtagChips = (p.subtags || []).map(s => `<span class="lit-subtag-chip">${escHtml(s)}</span>`).join('');
+  const productChip = p.product ? `<span class="lit-product-chip">${escHtml(p.product)}</span>` : '';
+  const unverified  = p.verified === false ? '<span class="lit-unverified-badge">Unverified</span>' : '';
+  const expanded    = litState.expanded.has(p.id);
+  const hasUrl      = p.url && p.url !== '#';
+  const titleHtml   = hasUrl
+    ? `<a href="${escAttr(p.url)}" target="_blank" rel="noopener noreferrer">${escHtml(p.title || '(untitled)')}</a>`
+    : escHtml(p.title || '(untitled)');
+  const titleDe     = p.title_de
+    ? `<div class="lit-patent-title-de">${escHtml(p.title_de)}</div>`
+    : '';
+  const inventors   = Array.isArray(p.inventors) && p.inventors.length
+    ? p.inventors.join(', ')
+    : (p.authors || '—');
+  const family      = Array.isArray(p.family) ? p.family : [];
+  const MAX_VISIBLE_JUR = 4;
+  const visibleFam  = family.slice(0, MAX_VISIBLE_JUR);
+  const hiddenCount = Math.max(0, family.length - MAX_VISIBLE_JUR);
+  const jurChips    = visibleFam.map(f => {
+    const status = (f.status || '').toLowerCase();
+    const cls = status.startsWith('granted') ? 'jur-granted'
+              : status.startsWith('pending') ? 'jur-pending'
+              : status.startsWith('ceased')  ? 'jur-ceased'
+              : '';
+    const statusLabel = status.startsWith('ceased') ? 'ceased' : (status || '—');
+    const title = `${f.publication_number || f.number || ''} — ${f.status || ''}`;
+    return `<span class="lit-jur-chip ${cls}" title="${escAttr(title)}"><span class="lit-jur-jx">${escHtml(f.jurisdiction || '?')}</span><span class="lit-jur-dot">•</span>${escHtml(statusLabel)}</span>`;
+  }).join('');
+  const moreChip = hiddenCount > 0 ? `<span class="lit-jur-more">+${hiddenCount} more</span>` : '';
+  const summary  = p.summary || '';
+  const showFamilyToggle = family.length > 0;
+  const linkHtml = hasUrl
+    ? `<a class="lit-doi" href="${escAttr(p.url)}" target="_blank" rel="noopener noreferrer">View on Google Patents</a>`
+    : '<span class="lit-doi" style="opacity:0.5">no link</span>';
+  const familyRows = family.map(f => `
+    <tr>
+      <td>${escHtml(f.number || '—')}</td>
+      <td>${f.url ? `<a href="${escAttr(f.url)}" target="_blank" rel="noopener noreferrer">${escHtml(f.publication_number || '—')}</a>` : escHtml(f.publication_number || '—')}</td>
+      <td>${escHtml(f.jurisdiction || '—')}</td>
+      <td>${escHtml(f.status || '—')}</td>
+      <td>${escHtml(f.publication_date || '—')}</td>
+      ${f.note ? `<td class="lit-patent-fam-note">${escHtml(f.note)}</td>` : '<td></td>'}
+    </tr>`).join('');
+  const familyBlock = (expanded && showFamilyToggle) ? `
+    <div class="lit-patent-family">
+      <div class="lit-patent-family-title">Patent family — ${family.length} member${family.length === 1 ? '' : 's'}</div>
+      <table>
+        <thead><tr><th>Application no.</th><th>Publication</th><th>Jur.</th><th>Status</th><th>Pub. date</th><th>Note</th></tr></thead>
+        <tbody>${familyRows}</tbody>
+      </table>
+    </div>` : '';
+
+  return `
+    <div class="lit-card lit-patent-card" data-paper-id="${escAttr(p.id)}">
+      <div class="lit-card-chips" style="margin-bottom:8px">
+        <span class="lit-patent-chip" title="Cubert GmbH patent">Patent</span>
+        <span class="lit-cluster-chip cluster-${safeCluster}">${escHtml(p.cluster || '—')}</span>
+      </div>
+      <div class="lit-card-title">${titleHtml}</div>
+      ${titleDe}
+      <div class="lit-card-meta">
+        <span class="lit-card-meta-label">Inventors:</span>${escHtml(inventors)}<span class="lit-meta-sep">·</span>
+        ${p.year || '—'}<span class="lit-meta-sep">·</span>
+        <em>${escHtml(p.assignee || 'Cubert GmbH')}</em>
+      </div>
+      <div class="lit-patent-number-line">
+        ${p.patent_number ? `<span class="lit-patent-number">${escHtml(p.patent_number)}</span>` : ''}
+        ${p.patent_attorney_ref ? `<span class="lit-patent-attyref">Atty. ref. ${escHtml(p.patent_attorney_ref)}</span>` : ''}
+      </div>
+      <div class="lit-card-chips">
+        ${jurChips}
+        ${moreChip}
+        ${subtagChips}
+        ${productChip}
+        ${unverified}
+      </div>
+      <div class="lit-card-summary ${expanded ? 'expanded' : ''}" id="lit-summary-${escAttr(p.id)}">${escHtml(summary)}</div>
+      ${familyBlock}
+      <div class="lit-card-foot">
+        ${linkHtml}
+        ${showFamilyToggle ? `<button class="lit-card-toggle" onclick="toggleLitSummary('${escAttr(p.id)}')">${expanded ? 'Hide family' : 'Show family'}</button>` : '<span></span>'}
+      </div>
+    </div>`;
+}
+
+function renderLitLineageCard(p) {
+  const safeCluster = (p.cluster || '').replace(/&/g, '');
+  const hwCat = litHardwareCategory(p);
+  const hwClass = hwCat === 'Cubert' ? 'hw-cubert' : hwCat === 'Other' ? 'hw-other' : 'hw-unknown';
+  const hwLabel = hwCat === 'Cubert' ? 'Cubert hardware' : hwCat === 'Other' ? 'Other vendor' : 'Hardware unknown';
+  const anchorChip = p.cited_anchor ? `<span class="lit-anchor-chip">${escHtml(p.cited_anchor)}</span>` : '';
+  const hwChip = `<span class="lit-hw-chip ${hwClass}">${escHtml(hwLabel)}</span>`;
+  const hasUrl = p.url && p.url !== '#';
+  const titleHtml = hasUrl
+    ? `<a href="${escAttr(p.url)}" target="_blank" rel="noopener noreferrer">${escHtml(p.title || '(untitled)')}</a>`
+    : escHtml(p.title || '(untitled)');
+  const doiHtml = p.doi
+    ? `<a class="lit-doi" href="https://doi.org/${escAttr(p.doi)}" target="_blank" rel="noopener noreferrer">doi:${escHtml(p.doi)}</a>`
+    : '<span class="lit-doi" style="opacity:0.5">no DOI</span>';
+  const summary = p.summary || '';
+  const expanded = litState.expanded.has(p.id);
+  const showToggle = summary.length > 180;
+  const summaryBlock = summary
+    ? `<div class="lit-card-summary ${expanded ? 'expanded' : ''}" id="lit-summary-${escAttr(p.id)}" style="-webkit-line-clamp:1">${escHtml(summary)}</div>`
+    : '';
+
+  return `
+    <div class="lit-card" data-paper-id="${escAttr(p.id)}">
+      <div class="lit-card-title">${titleHtml}</div>
+      <div class="lit-card-meta">
+        ${escHtml(p.authors || '—')}<span class="lit-meta-sep">·</span>
+        ${p.year || '—'}<span class="lit-meta-sep">·</span>
+        <em>${escHtml(p.journal || '—')}</em>
+      </div>
+      <div class="lit-card-chips">
+        <span class="lit-cluster-chip cluster-${safeCluster}">${escHtml(p.cluster || '—')}</span>
+        ${anchorChip}
+        ${hwChip}
+      </div>
+      ${summaryBlock}
+      <div class="lit-card-foot">
+        ${doiHtml}
+        ${showToggle ? `<button class="lit-card-toggle" onclick="toggleLitSummary('${escAttr(p.id)}')">${expanded ? 'Show less' : 'Show more'}</button>` : '<span></span>'}
+      </div>
+      ${p.cited_anchor ? `<div class="lit-card-cites">Cites: ${escHtml(p.cited_anchor)}</div>` : ''}
+    </div>`;
+}
+
+function renderLitConferenceCard(p) {
+  const safeCluster = (p.cluster || '').replace(/&/g, '');
+  const subtagChips = (p.subtags || []).map(s => `<span class="lit-subtag-chip">${escHtml(s)}</span>`).join('');
+  const productChip = p.product ? `<span class="lit-product-chip">${escHtml(p.product)}</span>` : '';
+  const kindLabels = {
+    'proceedings_paper': 'Proceedings paper',
+    'oral_presentation': 'Oral presentation',
+    'abstract':          'Abstract',
+    'poster':            'Poster',
+  };
+  const kindChip = p.kind ? `<span class="lit-kind-chip">${escHtml(kindLabels[p.kind] || p.kind)}</span>` : '';
+  const compareChip = litComparisonChip(p);
+  const unverified = p.verified === false ? '<span class="lit-unverified-badge">Unverified</span>' : '';
+  const expanded = litState.expanded.has(p.id);
+  const hasUrl = p.url && p.url !== '#';
+  const titleHtml = hasUrl
+    ? `<a href="${escAttr(p.url)}" target="_blank" rel="noopener noreferrer">${escHtml(p.title || '(untitled)')}</a>`
+    : escHtml(p.title || '(untitled)');
+  const doiHtml = p.doi
+    ? `<a class="lit-doi" href="https://doi.org/${escAttr(p.doi)}" target="_blank" rel="noopener noreferrer">doi:${escHtml(p.doi)}</a>`
+    : '<span class="lit-doi" style="opacity:0.5">no DOI</span>';
+  const summary = p.summary || '';
+  const showToggle = summary.length > 180;
+  const confLine = [p.conference, p.location].filter(Boolean).map(escHtml).join(' &middot; ');
+
+  return `
+    <div class="lit-card" data-paper-id="${escAttr(p.id)}">
+      <div class="lit-card-title">${titleHtml}</div>
+      <div class="lit-card-meta">
+        <span style="color:var(--c-text-light-soft);text-transform:uppercase;font-size:10px;letter-spacing:0.06em;font-weight:600">Presenters:</span>
+        ${escHtml(p.presenters || p.authors || '—')}<span class="lit-meta-sep">·</span>
+        ${p.year || '—'}
+      </div>
+      <div class="lit-conf-line">${confLine || '&mdash;'}</div>
+      <div class="lit-card-chips">
+        ${kindChip}
+        <span class="lit-cluster-chip cluster-${safeCluster}">${escHtml(p.cluster || '—')}</span>
+        ${compareChip}
+        ${subtagChips}
+        ${productChip}
+        ${unverified}
+      </div>
+      <div class="lit-card-summary ${expanded ? 'expanded' : ''}" id="lit-summary-${escAttr(p.id)}">${escHtml(summary)}</div>
+      <div class="lit-card-foot">
+        ${doiHtml}
+        ${showToggle ? `<button class="lit-card-toggle" onclick="toggleLitSummary('${escAttr(p.id)}')">${expanded ? 'Show less' : 'Show more'}</button>` : '<span></span>'}
+      </div>
+    </div>`;
+}
+
+function toggleLitSummary(id) {
+  if (litState.expanded.has(id)) litState.expanded.delete(id);
+  else                            litState.expanded.add(id);
+  renderLitList();
+}
+
+// Auto-load on page open (no tab switching in standalone build).
+window.addEventListener('load', loadLiterature);
+</script>
+
+</body>
+</html>
