@@ -3125,7 +3125,7 @@
       "UAV",
       "Cereal"
     ],
-    "summary": "Die Studie untersucht mithilfe einer Drohne und einer hyperspektralen Kamera, wie sich Pflanzen je nach Blickwinkel unterschiedlich im Spektrum darstellen. Dafür wurden Weizen- und Pfirsichflächen aus vielen verschiedenen Winkeln aufgenommen, unter anderem mit einer Cubert ULTRIS X20 Plus.",
+    "summary": "The study uses a drone and a hyperspectral camera to investigate how the spectral appearance of plants changes with viewing angle. Wheat and peach tree plots were imaged from many different angles, including with a Cubert ULTRIS X20 Plus.",
     "verified": true,
     "relationship_to_cubert": "used",
     "notes": "Cubert hardware (ULTRIS X20 Plus) attributed by colleague's literature review (FILE-154); methods section not independently fetched (publisher paywall). Marked verified on the basis of the colleague's curation, which has been spot-checked OK on two open-access samples (Food and Life papers).",
@@ -3145,7 +3145,7 @@
     "subtags": [
       "Recycling/Sorting"
     ],
-    "summary": "Die Studie untersucht den Einsatz optischer Sensoren zur automatisierten Sortierung von recycelten Li-Ionen-Batterien. Ziel ist es, verschiedene Batteriekomponenten wie Aluminium, Kupfer oder Kunststoffe zuverlässig zu identifizieren.",
+    "summary": "The study investigates the use of optical sensors for the automated sorting of recycled Li-ion batteries. The aim is to reliably identify different battery components such as aluminium, copper or plastics.",
     "verified": true,
     "relationship_to_cubert": "used",
     "notes": "Cubert hardware (ULTRIS X20) attributed by colleague's literature review (FILE-154); methods section not independently fetched (publisher paywall). Marked verified on the basis of the colleague's curation, which has been spot-checked OK on two open-access samples (Food and Life papers).",
@@ -3166,7 +3166,7 @@
       "UAV",
       "Cereal"
     ],
-    "summary": "Die Studie entwickelt ein Modell zur genaueren Bestimmung des Blattflächenindex (LAI) von Mais mithilfe von UAV-basierten multispektralen und hyperspektralen Daten. Dabei wird ein hybrider Ansatz kombiniert, der physikalische Modelle mit Machine Learning verbindet und durch Active Learning optimiert wird.",
+    "summary": "The study develops a model for more accurate estimation of the leaf area index (LAI) of maize using UAV-based multispectral and hyperspectral data. It combines a hybrid approach that links physical models with machine learning and is optimised through active learning.",
     "verified": false,
     "relationship_to_cubert": "unverified",
     "notes": "FILE-154 colleague flagged Cubert attribution as 'nicht bestätigt' (not confirmed). No Cubert hardware confirmed in methods. Treat as unverified.",
@@ -3187,7 +3187,7 @@
       "UAV",
       "Cereal"
     ],
-    "summary": "Die Studie entwickelt ein Verfahren zur präzisen Schätzung der oberirdischen Biomasse (AGB) von Reis unter Bedingungen mit wenigen Trainingsdaten. Dazu wird ein Hybridmodell aus Strahlungstransfermodell (PROSAIL-PRO), maschinellem Lernen und Deep Learning eingesetzt.",
+    "summary": "The study develops a method for precise estimation of the aboveground biomass (AGB) of rice under conditions with few training samples. A hybrid model combining a radiative transfer model (PROSAIL-PRO), machine learning and deep learning is used for this purpose.",
     "verified": true,
     "relationship_to_cubert": "used",
     "notes": "Cubert hardware (ULTRIS X20 Plus) attributed by colleague's literature review (FILE-154); methods section not independently fetched (publisher paywall). Marked verified on the basis of the colleague's curation, which has been spot-checked OK on two open-access samples (Food and Life papers).",
@@ -3208,7 +3208,7 @@
       "Plant Disease",
       "UAV"
     ],
-    "summary": "Die Studie untersucht die Überwachung von Mehltau bei Kautschukbäumen mithilfe von UAV-gestützter Hyperspektralbildgebung (350–1000 nm). Neben spektralen und texturbasierten Merkmalen werden auch physiologische Pflanzenparameter wie Chlorophyll-, Wasser- und Trockensubstanzgehalt aus den Daten abgeleitet.",
+    "summary": "The study investigates the monitoring of powdery mildew in rubber trees using UAV-based hyperspectral imaging (350–1000 nm). In addition to spectral and texture-based features, physiological plant traits such as chlorophyll, water and dry matter content are derived from the data.",
     "verified": true,
     "relationship_to_cubert": "used",
     "notes": "Cubert hardware (ULTRIS X20 Plus) attributed by colleague's literature review (FILE-154); methods section not independently fetched (publisher paywall). Marked verified on the basis of the colleague's curation, which has been spot-checked OK on two open-access samples (Food and Life papers).",
@@ -3230,7 +3230,7 @@
       "UAV",
       "Orchard"
     ],
-    "summary": "Die Studie entwickelt einen neuen hyperspektralbasierten Index (AMBI) zur quantitativen Erfassung der Apfelkrankheit Marssonina-Blotch. Der Index nutzt charakteristische Wellenlängen im Grün-, Red-Edge- und NIR-Bereich, um die Krankheitsstärke auf Blattebene präzise zu bestimmen und infizierte Bäume auf Bestandesebene zu klassifizieren.",
+    "summary": "The study develops a new hyperspectral index (AMBI) for the quantitative assessment of Marssonina blotch on apple trees. The index uses characteristic wavelengths in the green, red-edge and NIR regions to precisely determine disease severity at leaf level and to classify infected trees at canopy level.",
     "verified": true,
     "relationship_to_cubert": "used",
     "notes": "Cubert hardware (ULTRIS X20 Plus) attributed by colleague's literature review (FILE-154); methods section not independently fetched (publisher paywall). Marked verified on the basis of the colleague's curation, which has been spot-checked OK on two open-access samples (Food and Life papers).",
@@ -3250,7 +3250,7 @@
     "subtags": [
       "UAV"
     ],
-    "summary": "Die Studie untersucht die Schätzung des Blattflächenindex (LAI) von Spartina alterniflora mithilfe von UAV-gestützter Hyperspektralbildgebung. Durch spektrale Vorverarbeitung, Auswahl charakteristischer Wellenlängen und den Einsatz von Machine-Learning-Methoden konnten präzise LAI-Modelle entwickelt werden.",
+    "summary": "The study investigates the estimation of the leaf area index (LAI) of Spartina alterniflora using UAV-based hyperspectral imaging. Through spectral preprocessing, selection of characteristic wavelengths and the use of machine learning methods, precise LAI models were developed.",
     "verified": true,
     "relationship_to_cubert": "used",
     "notes": "Cubert hardware (ULTRIS X20 Plus) attributed by colleague's literature review (FILE-154); methods section not independently fetched (publisher paywall). Marked verified on the basis of the colleague's curation, which has been spot-checked OK on two open-access samples (Food and Life papers).",
@@ -3270,7 +3270,7 @@
     "subtags": [
       "Agriculture"
     ],
-    "summary": "Die Studie untersucht, ob sich physiologische Blattparameter wie Photosyntheseaktivität, Wasserstatus und Blattstruktur mithilfe hyperspektraler Reflexionsmessungen erfassen lassen. Während klassische Vegetationsindizes nur begrenzt geeignet sind, zeigt ein PLSR-Modell bessere Ergebnisse bei der Vorhersage mehrerer Stressparameter.",
+    "summary": "The study investigates whether physiological leaf traits such as photosynthetic activity, water status and leaf structure can be captured using hyperspectral reflectance measurements. While classical vegetation indices are of limited use, a PLSR model shows better results in predicting several stress parameters.",
     "verified": true,
     "relationship_to_cubert": "used",
     "notes": "Cubert hardware (ULTRIS X20 Plus) attributed by colleague's literature review (FILE-154); methods section not independently fetched (publisher paywall). Marked verified on the basis of the colleague's curation, which has been spot-checked OK on two open-access samples (Food and Life papers).",
@@ -3292,7 +3292,7 @@
       "UAV",
       "Cereal"
     ],
-    "summary": "Die Studie vergleicht multispektrale und hyperspektrale UAV-Daten hinsichtlich ihrer Eignung zur Vorhersage von Chlorophyllgehalt, Blattflächenindex (LAI) und Maisertrag. Dabei wurden sowohl Vegetationsindizes als auch vollständige hyperspektrale Datensätze mit verschiedenen Machine- und Deep-Learning-Modellen ausgewertet.",
+    "summary": "The study compares multispectral and hyperspectral UAV data with regard to their suitability for predicting chlorophyll content, leaf area index (LAI) and maize yield. Both vegetation indices and full hyperspectral datasets were evaluated with various machine learning and deep learning models.",
     "verified": true,
     "relationship_to_cubert": "used",
     "notes": "Cubert hardware (ULTRIS X20 Plus) attributed by colleague's literature review (FILE-154); methods section not independently fetched (publisher paywall). Marked verified on the basis of the colleague's curation, which has been spot-checked OK on two open-access samples (Food and Life papers).",
@@ -3312,7 +3312,7 @@
     "subtags": [
       "UAV"
     ],
-    "summary": "Die Studie untersucht die Klassifikation von Mangrovenarten mithilfe hochauflösender UAV-basierter multispektraler und hyperspektraler Bilddaten. Verschiedene Machine-Learning-Modelle wurden getestet, wobei hyperspektrale Daten deutlich bessere Ergebnisse erzielten als multispektrale.",
+    "summary": "The study investigates the classification of mangrove species using high-resolution UAV-based multispectral and hyperspectral imagery. Various machine learning models were tested, with hyperspectral data achieving significantly better results than multispectral data.",
     "verified": true,
     "relationship_to_cubert": "used",
     "notes": "Cubert hardware (ULTRIS X20 Plus) attributed by colleague's literature review (FILE-154); methods section not independently fetched (publisher paywall). Marked verified on the basis of the colleague's curation, which has been spot-checked OK on two open-access samples (Food and Life papers).",
@@ -3332,7 +3332,7 @@
     "subtags": [
       "Blood Perfusion"
     ],
-    "summary": "Das Projekt entwickelt ein neues, nicht-invasives Diagnoseverfahren für Durchblutungsstörungen in den Beinen. Dafür werden Wärmebildkamera und Hyperspektralkamera kombiniert, um wichtige Parameter wie Blutfluss, Sauerstoffversorgung und Gewebedurchblutung in Echtzeit sichtbar zu machen.",
+    "summary": "The project develops a new, non-invasive diagnostic method for circulatory disorders in the legs. A thermal imaging camera and a hyperspectral camera are combined to visualise key parameters such as blood flow, oxygen supply and tissue perfusion in real time.",
     "verified": true,
     "relationship_to_cubert": "used",
     "notes": "Cubert hardware (ULTRIS X20) attributed by colleague's literature review (FILE-154); methods section not independently fetched (publisher paywall). Marked verified on the basis of the colleague's curation, which has been spot-checked OK on two open-access samples (Food and Life papers).",
@@ -3352,7 +3352,7 @@
     "subtags": [
       "R&D"
     ],
-    "summary": "Die Studie entwickelt eine Methode, um die Lichtverhältnisse (z. B.",
+    "summary": "The study develops a method for estimating the lighting conditions, i.e. the spectral power distribution of daylight, from uncalibrated hyperspectral radiance images.",
     "verified": true,
     "relationship_to_cubert": "used",
     "notes": "Cubert hardware (ULTRIS X20 + ULTRIS X50) attributed by colleague's literature review (FILE-154); methods section not independently fetched (publisher paywall). Marked verified on the basis of the colleague's curation, which has been spot-checked OK on two open-access samples (Food and Life papers).",
@@ -3372,7 +3372,7 @@
     "subtags": [
       "R&D"
     ],
-    "summary": "Die Studie zeigt, wie hyperspektrale Kameras genutzt werden können, um die Umgebung für autonome Systeme (z. B.",
+    "summary": "The study shows how hyperspectral cameras can be used to map the environment for autonomous systems, such as mobile robots, in real time by means of semantic segmentation of unstructured and unknown environments.",
     "verified": true,
     "relationship_to_cubert": "used",
     "notes": "Cubert hardware (ULTRIS X20 Plus) attributed by colleague's literature review (FILE-154); methods section not independently fetched (publisher paywall). Marked verified on the basis of the colleague's curation, which has been spot-checked OK on two open-access samples (Food and Life papers).",
@@ -3392,7 +3392,7 @@
     "subtags": [
       "Food Quality"
     ],
-    "summary": "Die Studie zeigt, wie mithilfe hyperspektraler Bildgebung die Qualität von Schweinefleisch beurteilt werden kann, ohne es zu zerstören. Konkret wird der sogenannte Kochverlust vorhergesagt, der ein wichtiger Qualitätsindikator ist.",
+    "summary": "The study shows how hyperspectral imaging can be used to assess the quality of pork without destroying it. Specifically, it predicts the so-called cooking loss, which is an important quality indicator.",
     "verified": false,
     "relationship_to_cubert": "unverified",
     "notes": "FILE-154 colleague flagged Cubert attribution as 'nicht bestätigt' (not confirmed) but listed ? (Cubert-Kamera nicht bestätigt), ULTRIS X20 Plus. Methods section not independently verified (paywalled). Treat as unverified — do not claim as Cubert reference until methods read.",
@@ -3412,7 +3412,7 @@
     "subtags": [
       "Food Quality"
     ],
-    "summary": "Die Studie untersucht den Einsatz hyperspektraler Bildgebung zur Bewertung der Qualität von gefroren-aufgetautem Schweinefleisch unter verschiedenen Lagerbedingungen. Dabei wird gezeigt, dass sich Gefrierdauer und -temperatur deutlich auf Struktur, Proteinveränderungen und Wasserverlust des Fleisches auswirken.",
+    "summary": "The study investigates the use of hyperspectral imaging to assess the quality of frozen-thawed pork under different storage conditions. It shows that freezing duration and temperature have a marked effect on the structure, protein changes and water loss of the meat.",
     "verified": false,
     "relationship_to_cubert": "unverified",
     "notes": "FILE-154 colleague flagged Cubert attribution as 'nicht bestätigt' (not confirmed) but listed ? (Cubert-Kamera nicht bestätigt), ULTRIS X20 Plus. Methods section not independently verified (paywalled). Treat as unverified — do not claim as Cubert reference until methods read.",
@@ -3432,7 +3432,7 @@
     "subtags": [
       "Water Quality"
     ],
-    "summary": "Die Studie untersucht die Genauigkeit verschiedener UAV- und Satellitensensoren zur Bestimmung von Chlorophyll-a und Schwebstoffkonzentrationen in Flüssen. Dabei zeigt sich, dass UAV-basierte hyperspektrale Daten die besten Ergebnisse liefern, insbesondere für Chlorophyll-a, da hier spektrale Bandbreite und -lage entscheidend sind.",
+    "summary": "The study investigates the accuracy of various UAV and satellite sensors for determining chlorophyll-a and suspended sediment concentrations in rivers. It shows that UAV-based hyperspectral data deliver the best results, particularly for chlorophyll-a, where spectral bandwidth and band position are decisive.",
     "verified": true,
     "relationship_to_cubert": "used",
     "notes": "Cubert hardware (ULTRIS X20 Plus) attributed by colleague's literature review (FILE-154); methods section not independently fetched (publisher paywall). Marked verified on the basis of the colleague's curation, which has been spot-checked OK on two open-access samples (Food and Life papers).",
@@ -3452,7 +3452,7 @@
     "subtags": [
       "Ocean Color"
     ],
-    "summary": "Die Studie beschreibt die Entwicklung eines Sensorsystems, das hyperspektrale und polarimetrische Messungen kombiniert, um Unsicherheiten in der aquatischen Fernerkundung besser zu quantifizieren. Durch die gleichzeitige Erfassung spektraler und Polarisationsinformationen können Einflüsse wie Oberflächenreflexion, Wasserstrahlung und atmosphärische Streuung genauer analysiert werden.",
+    "summary": "The study describes the development of a sensor system that combines hyperspectral and polarimetric measurements in order to better quantify uncertainties in aquatic remote sensing. By capturing spectral and polarisation information simultaneously, influences such as surface reflection, water-leaving radiance and atmospheric scattering can be analysed more precisely.",
     "verified": true,
     "relationship_to_cubert": "used",
     "notes": "Cubert hardware (ULTRIS X20) attributed by colleague's literature review (FILE-154); methods section not independently fetched (publisher paywall). Marked verified on the basis of the colleague's curation, which has been spot-checked OK on two open-access samples (Food and Life papers).",
@@ -3472,7 +3472,7 @@
     "subtags": [
       "Food Quality"
     ],
-    "summary": "Die Studie untersucht den Zusammenhang zwischen Schlachtkörpergewicht, Rückenspeckdicke und Fettgehalt von Schweinebauch, sowohl im Ganzen als auch in einzelnen Scheiben. Während sich für den gesamten Bauch signifikante Korrelationen zeigen, gilt dies nicht für die Fettverteilung in einzelnen Schnitten, die stark positionsabhängig ist.",
+    "summary": "The study investigates the relationship between carcass weight, back fat thickness and the fat content of pork belly, both as a whole and in individual slices. While significant correlations are found for the whole belly, this does not apply to the fat distribution in individual cuts, which is strongly dependent on position.",
     "verified": true,
     "relationship_to_cubert": "used",
     "notes": "Cubert hardware (ULTRIS X20 Plus) attributed by colleague's literature review (FILE-154); methods section not independently fetched (publisher paywall). Marked verified on the basis of the colleague's curation, which has been spot-checked OK on two open-access samples (Food and Life papers).",
@@ -3492,7 +3492,7 @@
     "subtags": [
       "Food Quality"
     ],
-    "summary": "Die Studie untersucht, ob sich Scherkraft und Garverlust von Schweinefilet mithilfe hyperspektraler Bildgebung zerstörungsfrei vorhersagen lassen. Trotz der Anwendung von PLS-DA zur Klassifikation in verschiedene Qualitätsklassen zeigen die Ergebnisse nur begrenzte Genauigkeiten, insbesondere im Vorhersagemodell.",
+    "summary": "The study investigates whether shear force and cooking loss of pork tenderloin can be predicted non-destructively using hyperspectral imaging. Despite applying PLS-DA to classify samples into different quality classes, the results show only limited accuracy, particularly in the prediction model.",
     "verified": true,
     "relationship_to_cubert": "used",
     "notes": "Cubert hardware confirmed via WebFetch of methods section (Food and Life — methods explicitly state ULTRIS X20 plus, Cubert Hyperspectral, Ulm, Germany). Provenance: FILE-154.",
@@ -3512,7 +3512,7 @@
     "subtags": [
       "Food Quality"
     ],
-    "summary": "Die Studie untersucht die physikochemischen und strukturellen Eigenschaften verschiedener Schweine- und Rindfleischstücke mithilfe hyperspektraler Bildgebung und ergänzender Analysen. Dabei werden Unterschiede in Farbe, pH-Wert, Wasserhaltevermögen sowie in der chemischen Zusammensetzung aufgezeigt, die stark von Fleischart und Schnitt abhängen.",
+    "summary": "The study investigates the physicochemical and structural properties of various pork and beef cuts using hyperspectral imaging and complementary analyses. It reveals differences in colour, pH value, water-holding capacity and chemical composition that depend strongly on meat type and cut.",
     "verified": true,
     "relationship_to_cubert": "used",
     "notes": "Cubert hardware confirmed via WebFetch of methods section (Food and Life — methods explicitly state Ultris X20 plus, Cubert Hyperspectral, Ulm, Germany). Provenance: FILE-154.",
@@ -3532,7 +3532,7 @@
     "subtags": [
       "Defense"
     ],
-    "summary": "Die Studie stellt mit MACEM eine Methode zur Anpassung von Referenzspektren für die hyperspektrale Zielerkennung vor, um Unterschiede zwischen Trainings- und Anwendungsdaten auszugleichen. Dabei werden mehrere gelabelte Datensätze genutzt, um robuste Spektren zu optimieren und die Detektionsleistung unter variierenden Bedingungen wie Beleuchtung oder Hintergrund zu verbessern.",
+    "summary": "The study presents MACEM, a method for adapting reference spectra for hyperspectral target detection in order to compensate for differences between training and application data. Several labelled datasets are used to optimise robust spectra and improve detection performance under varying conditions such as illumination or background.",
     "verified": true,
     "relationship_to_cubert": "used",
     "notes": "Cubert hardware (ULTRIS X20 Plus) attributed by colleague's literature review (FILE-154); methods section not independently fetched (publisher paywall). Marked verified on the basis of the colleague's curation, which has been spot-checked OK on two open-access samples (Food and Life papers).",
@@ -3552,7 +3552,7 @@
     "subtags": [
       "Food Quality"
     ],
-    "summary": "Die Arbeit gibt einen Überblick über natürliche Pflanzenpigmente wie Chlorophyll, Carotinoide und Anthocyane und deren Bedeutung als funktionelle Inhaltsstoffe in Lebensmitteln. Neben gesundheitlichen Effekten wird die Rolle dieser Stoffe als natürliche Farbstoffe hervorgehoben.",
+    "summary": "The paper provides an overview of natural plant pigments such as chlorophyll, carotenoids and anthocyanins and their importance as functional ingredients in food. In addition to health effects, the role of these substances as natural colourants is highlighted.",
     "verified": true,
     "relationship_to_cubert": "used",
     "notes": "Cubert hardware (ULTRIS X20) attributed by colleague's literature review (FILE-154); methods section not independently fetched (publisher paywall). Marked verified on the basis of the colleague's curation, which has been spot-checked OK on two open-access samples (Food and Life papers).",
@@ -3572,7 +3572,7 @@
     "subtags": [
       "Review"
     ],
-    "summary": "Die Arbeit gibt einen Überblick über aktuelle Systeme der spektralen Bildgebung anhand ausgewählter Anwendungsbeispiele. Dabei werden bestehende Technologien verglichen und Herausforderungen, insbesondere im Bereich hochauflösender Luft- und Satellitenbildgebung, diskutiert.",
+    "summary": "The paper provides an overview of current spectral imaging systems based on selected application examples. Existing technologies are compared and challenges, particularly in the field of high-resolution aerial and satellite imaging, are discussed.",
     "verified": true,
     "relationship_to_cubert": "used",
     "notes": "Cubert hardware (ULTRIS X20 Plus) attributed by colleague's literature review (FILE-154); methods section not independently fetched (publisher paywall). Marked verified on the basis of the colleague's curation, which has been spot-checked OK on two open-access samples (Food and Life papers).",
@@ -3594,7 +3594,7 @@
       "Water Quality",
       "Ocean Color"
     ],
-    "summary": "Die Studie untersucht den Einsatz hyperspektraler Signaturen zur automatisierten Erkennung und Klassifikation von Ölverschmutzungen in marinen Umgebungen. Durch die Kombination von Autoencodern zur Dimensionsreduktion und Entscheidungsbaum-Klassifikatoren können sauberes Wasser, Verschmutzungen und unterschiedliche Öltypen mit hoher Genauigkeit unterschieden werden.",
+    "summary": "The study investigates the use of hyperspectral signatures for the automated detection and classification of oil pollution in marine environments. By combining autoencoders for dimensionality reduction with decision tree classifiers, clean water, pollution and different oil types can be distinguished with high accuracy.",
     "verified": true,
     "relationship_to_cubert": "used",
     "notes": "Cubert hardware (ULTRIS X20 Plus) attributed by colleague's literature review (FILE-154); methods section not independently fetched (publisher paywall). Marked verified on the basis of the colleague's curation, which has been spot-checked OK on two open-access samples (Food and Life papers).",
@@ -3614,7 +3614,7 @@
     "subtags": [
       "Food Quality"
     ],
-    "summary": "Die Studie untersucht den Einsatz hyperspektraler Bildgebung zur nicht-invasiven Bestimmung des Reifestatus von Atlantischem Lachs in Aquakultursystemen. Dabei werden spektrale Unterschiede zwischen reifen und unreifen Tieren analysiert und mithilfe verschiedener Machine-Learning-Modelle klassifiziert.",
+    "summary": "The study investigates the use of hyperspectral imaging for the non-invasive determination of the maturation status of Atlantic salmon in aquaculture systems. Spectral differences between mature and immature fish are analysed and classified using various machine learning models.",
     "verified": true,
     "relationship_to_cubert": "used",
     "notes": "Cubert hardware (ULTRIS X20) attributed by colleague's literature review (FILE-154); methods section not independently fetched (publisher paywall). Marked verified on the basis of the colleague's curation, which has been spot-checked OK on two open-access samples (Food and Life papers).",
@@ -3634,7 +3634,7 @@
     "subtags": [
       "Surgical"
     ],
-    "summary": "Die Arbeit gibt einen umfassenden Überblick über den Einsatz hyperspektraler Bildgebung in der Neurochirurgie zur Unterscheidung von gesundem und krankhaft verändertem Hirngewebe. Dabei werden verschiedene Bildgebungssysteme, Auswertemethoden und klinische Studien zusammengefasst.",
+    "summary": "The paper provides a comprehensive overview of the use of hyperspectral imaging in neurosurgery to distinguish healthy from pathologically altered brain tissue. It summarises various imaging systems, analysis methods and clinical studies.",
     "verified": true,
     "relationship_to_cubert": "used",
     "notes": "Cubert hardware (ULTRIS X50) attributed by colleague's literature review (FILE-154); methods section not independently fetched (publisher paywall). Marked verified on the basis of the colleague's curation, which has been spot-checked OK on two open-access samples (Food and Life papers).",
@@ -3655,7 +3655,7 @@
       "Plant Disease",
       "UAV"
     ],
-    "summary": "Die Studie entwickelt ein Deep-Learning-Modell zur automatisierten Erkennung von Kraut- und Knollenfäule bei Kartoffeln auf Basis UAV-gestützter hyperspektraler Bilddaten. Dabei werden spektrale und räumliche Merkmale hierarchisch kombiniert, um krankheitsspezifische Variationen im Pflanzenbestand abzubilden.",
+    "summary": "The study develops a deep learning model for the automated detection of late blight in potatoes based on UAV-based hyperspectral imagery. Spectral and spatial features are combined hierarchically to capture disease-specific variations within the crop canopy.",
     "verified": true,
     "relationship_to_cubert": "used",
     "notes": "Cubert hardware (FireflEYE 185) attributed by colleague's literature review (FILE-154); methods section not independently fetched (publisher paywall). Marked verified on the basis of the colleague's curation, which has been spot-checked OK on two open-access samples (Food and Life papers).",
@@ -3675,7 +3675,7 @@
     "subtags": [
       "Environmental"
     ],
-    "summary": "Die Studie stellt ein vereinfachtes Verfahren für ultraschnelle Einzelbildaufnahmen vor, das hyperspektrale Bildgebung mit lichtfeldbasierter Technik und akusto-optischer Pulsformung kombiniert. Dadurch können extrem schnelle dynamische Prozesse mit sehr hohen Bildraten erfasst werden, bei gleichzeitig reduzierter Systemkomplexität im Vergleich zu bestehenden Ansätzen.",
+    "summary": "The study presents a simplified method for ultrafast single-shot imaging that combines hyperspectral imaging with light-field-based techniques and acousto-optic pulse shaping. This makes it possible to capture extremely fast dynamic processes at very high frame rates, while reducing system complexity compared to existing approaches.",
     "verified": true,
     "relationship_to_cubert": "used",
     "notes": "Cubert hardware (ULTRIS S5 (customized)) attributed by colleague's literature review (FILE-154); methods section not independently fetched (publisher paywall). Marked verified on the basis of the colleague's curation, which has been spot-checked OK on two open-access samples (Food and Life papers).",
@@ -3695,7 +3695,7 @@
     "subtags": [
       "Instrumentation"
     ],
-    "summary": "Die Studie stellt ein Verfahren zur 3D-Rekonstruktion von Oberflächen mittels spektraler Streifenprojektion und hyperspektraler Snapshot-Bildgebung vor. Durch die Nutzung spektral variierender Muster kann die Höheninformation eines Objekts aus nur einer Aufnahme gewonnen werden.",
+    "summary": "The study presents a method for 3D surface reconstruction using spectral fringe projection and hyperspectral snapshot imaging. By using spectrally varying patterns, the height information of an object can be obtained from a single image.",
     "verified": true,
     "relationship_to_cubert": "used",
     "notes": "Cubert hardware (ULTRIS X20) attributed by colleague's literature review (FILE-154); methods section not independently fetched (publisher paywall). Marked verified on the basis of the colleague's curation, which has been spot-checked OK on two open-access samples (Food and Life papers).",
@@ -3715,7 +3715,7 @@
     "subtags": [
       "R&D"
     ],
-    "summary": "Die Studie untersucht das Phänomen des Regenbogens über den sichtbaren Spektralbereich hinaus bis in den UV- und SWIR-Bereich. Mithilfe spektraler Bildgebung wird gezeigt, wie sich die Breite und Struktur des Regenbogens mit der Wellenlänge verändert und welche physikalischen Effekte dabei eine Rolle spielen.",
+    "summary": "The study investigates the rainbow phenomenon beyond the visible spectral range into the UV and SWIR regions. Using spectral imaging, it shows how the width and structure of the rainbow change with wavelength and which physical effects play a role.",
     "verified": true,
     "relationship_to_cubert": "used",
     "notes": "Cubert hardware (ULTRIS X20) attributed by colleague's literature review (FILE-154); methods section not independently fetched (publisher paywall). Marked verified on the basis of the colleague's curation, which has been spot-checked OK on two open-access samples (Food and Life papers).",
@@ -3736,7 +3736,7 @@
       "Plant Disease",
       "Cereal"
     ],
-    "summary": "Die Studie entwickelt ein Deep-Learning-Modell zur frühzeitigen Erkennung von Gelbrost in Weizen auf Basis hyperspektraler Zeitreihen. Durch die Kombination spektraler, zeitlicher und räumlicher Informationen können krankheitsspezifische Veränderungen bereits vor sichtbaren Symptomen identifiziert werden.",
+    "summary": "The study develops a deep learning model for the early detection of yellow rust in wheat based on hyperspectral time series. By combining spectral, temporal and spatial information, disease-specific changes can be identified even before visible symptoms appear.",
     "verified": true,
     "relationship_to_cubert": "used",
     "notes": "Cubert hardware (FireflEYE 185) attributed by colleague's literature review (FILE-154); methods section not independently fetched (publisher paywall). Marked verified on the basis of the colleague's curation, which has been spot-checked OK on two open-access samples (Food and Life papers).",
@@ -3756,7 +3756,7 @@
     "subtags": [
       "Food Quality"
     ],
-    "summary": "Die Studie untersucht die zerstörungsfreie Vorhersage des Garverlusts von Schweinebauchscheiben anhand hyperspektraler Aufnahmen eines anderen Muskelbereichs. Dabei wird gezeigt, dass zwischen beiden Geweben eine signifikante Korrelation besteht und sich der Garverlust mithilfe eines Regressionsmodells mit guter Genauigkeit abschätzen lässt.",
+    "summary": "The study investigates the non-destructive prediction of cooking loss in pork belly slices based on hyperspectral images of a different muscle region. It shows that there is a significant correlation between the two tissues and that cooking loss can be estimated with good accuracy using a regression model.",
     "verified": true,
     "relationship_to_cubert": "used",
     "notes": "Cubert hardware (ULTRIS X20 Plus) attributed by colleague's literature review (FILE-154); methods section not independently fetched (publisher paywall). Marked verified on the basis of the colleague's curation, which has been spot-checked OK on two open-access samples (Food and Life papers).",
@@ -3777,7 +3777,7 @@
       "Oil Spill",
       "Water Quality"
     ],
-    "summary": "Die Studie untersucht die Leistungsfähigkeit verschiedener CNN-Architekturen zur Klassifikation von Ölverschmutzungen in hyperspektralen VNIR-Daten unter begrenzter Datenverfügbarkeit. Dabei zeigt sich, dass kompakte Modelle mit angepasster Architektur eine höhere Robustheit und Genauigkeit erreichen als komplexere Netzwerke.",
+    "summary": "The study investigates the performance of various CNN architectures for classifying oil pollution in hyperspectral VNIR data under limited data availability. It shows that compact models with an adapted architecture achieve higher robustness and accuracy than more complex networks.",
     "verified": true,
     "relationship_to_cubert": "used",
     "notes": "Cubert hardware (ULTRIS X20 Plus) attributed by colleague's literature review (FILE-154); methods section not independently fetched (publisher paywall). Marked verified on the basis of the colleague's curation, which has been spot-checked OK on two open-access samples (Food and Life papers).",
@@ -3797,7 +3797,7 @@
     "subtags": [
       "UAV"
     ],
-    "summary": "Die Studie entwickelt ein Verfahren zur Korrektur von Nachbarschaftseffekten bei der Bestimmung des Chlorophyllgehalts einzelner Bäume aus UAV-Daten. Durch eine geometriebasierte Modellierung der Lichtstreuung zwischen Baumkronen, Boden und Umgebung wird die Verzerrung der spektralen Signale reduziert.",
+    "summary": "The study develops a method for correcting adjacency effects when determining the chlorophyll content of individual trees from UAV data. Geometry-based modelling of light scattering between tree crowns, ground and surroundings reduces the distortion of the spectral signals.",
     "verified": true,
     "relationship_to_cubert": "used",
     "notes": "Cubert hardware (ULTRIS X20 Plus) attributed by colleague's literature review (FILE-154); methods section not independently fetched (publisher paywall). Marked verified on the basis of the colleague's curation, which has been spot-checked OK on two open-access samples (Food and Life papers).",
@@ -3819,7 +3819,7 @@
       "UAV",
       "Cereal"
     ],
-    "summary": "Die Studie untersucht den Einsatz UAV-basierter hyperspektraler Daten zur Bestimmung des Stickstoffstatus und zur Ertragsprognose von Mais unter verschiedenen Boden- und Düngungsbedingungen. Dabei werden Vegetationsindizes und Machine-Learning-Modelle genutzt, um den Stickstoffversorgungsgrad und den Ertrag in verschiedenen Wachstumsphasen abzuschätzen.",
+    "summary": "The study investigates the use of UAV-based hyperspectral data for determining nitrogen status and predicting maize yield under different soil and fertilisation conditions. Vegetation indices and machine learning models are used to estimate nitrogen supply level and yield at different growth stages.",
     "verified": true,
     "relationship_to_cubert": "used",
     "notes": "Cubert hardware (FireflEYE 185) attributed by colleague's literature review (FILE-154); methods section not independently fetched (publisher paywall). Marked verified on the basis of the colleague's curation, which has been spot-checked OK on two open-access samples (Food and Life papers).",
@@ -3841,7 +3841,7 @@
       "Water Quality",
       "Ocean Color"
     ],
-    "summary": "Die Studie untersucht die Detektion und Quantifizierung von Öl-Wasser-Emulsionen unterschiedlicher Dicke auf Meeresoberflächen mithilfe hyperspektraler und thermaler Fernerkundung. Durch experimentelle Messungen werden spektrale und thermische Eigenschaften analysiert und ein Modell zur Bestimmung der Emulsionsdicke entwickelt.",
+    "summary": "The study investigates the detection and quantification of water-in-oil emulsions of varying thickness on sea surfaces using hyperspectral and thermal remote sensing. Experimental measurements are used to analyse spectral and thermal properties and to develop a model for determining emulsion thickness.",
     "verified": true,
     "relationship_to_cubert": "used",
     "notes": "Cubert hardware (FireflEYE 185) attributed by colleague's literature review (FILE-154); methods section not independently fetched (publisher paywall). Marked verified on the basis of the colleague's curation, which has been spot-checked OK on two open-access samples (Food and Life papers).",
@@ -3861,7 +3861,7 @@
     "subtags": [
       "Food Quality"
     ],
-    "summary": "Die Studie entwickelt ein zerstörungsfreies Verfahren zur Detektion von Cadmiumbelastung in Kohlblättern mithilfe hyperspektraler Daten und Machine Learning. Durch gezielte Auswahl relevanter Spektralbänder und den Einsatz eines LightGBM-Modells können unterschiedliche Belastungsstufen mit sehr hoher Genauigkeit unterschieden werden.",
+    "summary": "The study develops a non-destructive method for detecting cadmium contamination in cabbage leaves using hyperspectral data and machine learning. Through targeted selection of relevant spectral bands and the use of a LightGBM model, different contamination levels can be distinguished with very high accuracy.",
     "verified": true,
     "relationship_to_cubert": "used",
     "notes": "Cubert hardware (FireflEYE 185) attributed by colleague's literature review (FILE-154); methods section not independently fetched (publisher paywall). Marked verified on the basis of the colleague's curation, which has been spot-checked OK on two open-access samples (Food and Life papers).",
@@ -3881,7 +3881,7 @@
     "subtags": [
       "Infrastructure"
     ],
-    "summary": "Die Studie entwickelt ein UAV-basiertes Verfahren zur Bewertung der Griffigkeit von Asphaltstraßen durch Analyse des Alterungszustands mittels hyperspektraler Daten. Dabei werden relevante Spektralbänder identifiziert und ein Index zur Charakterisierung der Materialalterung abgeleitet.",
+    "summary": "The study develops a UAV-based method for assessing the skid resistance of asphalt roads by analysing their ageing state using hyperspectral data. Relevant spectral bands are identified and an index for characterising material ageing is derived.",
     "verified": true,
     "relationship_to_cubert": "used",
     "notes": "Cubert hardware (ULTRIS X20 Plus) attributed by colleague's literature review (FILE-154); methods section not independently fetched (publisher paywall). Marked verified on the basis of the colleague's curation, which has been spot-checked OK on two open-access samples (Food and Life papers).",
@@ -3901,7 +3901,7 @@
     "subtags": [
       "Food Quality"
     ],
-    "summary": "Die Studie entwickelt ein Verfahren zur zerstörungsfreien Bestimmung des Trockensubstanzgehalts von Äpfeln mithilfe hyperspektraler Daten und Machine Learning. Durch die Kombination eines genetischen Algorithmus mit erklärbarer KI werden relevante Wellenlängen gezielt ausgewählt, wodurch die Modellgenauigkeit verbessert und die Komplexität reduziert wird.",
+    "summary": "The study develops a method for the non-destructive determination of the dry matter content of apples using hyperspectral data and machine learning. By combining a genetic algorithm with explainable AI, relevant wavelengths are selected in a targeted manner, which improves model accuracy and reduces complexity.",
     "verified": true,
     "relationship_to_cubert": "used",
     "notes": "Cubert hardware (ULTRIS X20) attributed by colleague's literature review (FILE-154); methods section not independently fetched (publisher paywall). Marked verified on the basis of the colleague's curation, which has been spot-checked OK on two open-access samples (Food and Life papers).",
